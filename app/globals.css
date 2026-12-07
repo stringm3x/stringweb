@@ -229,6 +229,8 @@
   .inicio-imprenta {
     --imprenta-imagen: url("/arte/sala1-imprenta-movil.webp");
     --imprenta-base: 72.61%;
+    /* El solape de un píxel evita una costura al ensamblar el grabado. */
+    --imprenta-recorte-inferior: calc(100% - var(--imprenta-base) - 1px);
     --imprenta-corte-izquierdo: 34.71%;
     --imprenta-corte-derecho: 65.88%;
   }
@@ -250,15 +252,15 @@
   }
 
   .inicio-imprenta-izquierda {
-    clip-path: inset(0 calc(100% - var(--imprenta-corte-izquierdo)) calc(100% - var(--imprenta-base)) 0);
+    clip-path: inset(0 calc(100% - var(--imprenta-corte-izquierdo)) var(--imprenta-recorte-inferior) 0);
   }
 
   .inicio-imprenta-centro {
-    clip-path: inset(0 calc(100% - var(--imprenta-corte-derecho)) calc(100% - var(--imprenta-base)) var(--imprenta-corte-izquierdo));
+    clip-path: inset(0 calc(100% - var(--imprenta-corte-derecho)) var(--imprenta-recorte-inferior) var(--imprenta-corte-izquierdo));
   }
 
   .inicio-imprenta-derecha {
-    clip-path: inset(0 0 calc(100% - var(--imprenta-base)) var(--imprenta-corte-derecho));
+    clip-path: inset(0 0 var(--imprenta-recorte-inferior) var(--imprenta-corte-derecho));
   }
 
   @media (prefers-reduced-motion: no-preference) {
