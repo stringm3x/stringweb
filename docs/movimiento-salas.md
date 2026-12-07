@@ -83,7 +83,9 @@ marca el paso en la lista; sin ella con movimiento reducido. Si se anima, va en 
 
 ## Sala 1 · Inicio
 
-Ya tiene su movimiento (el titular que se escribe, la ciudad que se dibuja, las estrellas). Solo se revisa que use los tokens.
+- **Al cargar**, los tres grupos de tipos móviles bajan un tramo corto y se asientan en el marco de imprenta con un leve desfase. El gesto ocurre una sola vez y usa `transform` y los tokens de movimiento existentes.
+- El titular y los enlaces están disponibles desde el inicio. El cursor de la firma parpadea.
+- **Con movimiento reducido**, la imprenta aparece ensamblada y el cursor queda fijo.
 
 ## Tu negocio (lote 11) — "Cada escalón suma calibre."
 

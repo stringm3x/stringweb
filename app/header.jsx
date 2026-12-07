@@ -117,7 +117,13 @@ export default function Header() {
           </nav>
 
           <div className="flex items-center gap-3">
-            <Boton href="/diagnostico" variante="primario" compacto className="hidden lg:inline-flex">
+            <Boton
+              href="/diagnostico"
+              variante={pathname === "/" ? "texto" : "primario"}
+              flecha={false}
+              compacto
+              className="hidden lg:inline-flex"
+            >
               Solicitar diagnóstico
             </Boton>
             <button
