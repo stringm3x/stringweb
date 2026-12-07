@@ -1,3 +1,4 @@
+import { EjemploPortada } from "@/app/components/salas/EjemploPortada";
 import { Sala1Inicio } from "@/app/components/salas/Sala1Inicio";
 import { Sala2Problema } from "@/app/components/salas/Sala2Problema";
 import { Sala3Caso } from "@/app/components/salas/Sala3Caso";
@@ -20,6 +21,7 @@ const Home = () => {
     <>
       <JsonLd datos={servicioProfesional()} />
       <Sala1Inicio />
+      <EjemploPortada />
       <Sala2Problema />
       <Sala3Caso />
       <Sala4Niveles />

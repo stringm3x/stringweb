@@ -1,43 +1,45 @@
+import { FiArrowDown } from "react-icons/fi";
 import { Boton } from "../ui/Boton";
-import { Ciudad } from "./Ciudad";
-import { Estrellas } from "./Estrellas";
-import { TitularTecleado } from "./TitularTecleado";
+import { Imprenta } from "./Imprenta";
 
-// Sala 1 · Inicio · Literatura (docs/textos.md). Arriba las estrellas; el
-// texto al centro; abajo la ciudad, en su propia franja.
 export function Sala1Inicio() {
   return (
-    <section
-      data-theme="noche"
-      className="relative overflow-hidden bg-fondo text-texto"
-    >
-      <Estrellas className="absolute inset-x-0 top-0 h-[70%]" />
+    <section data-theme="noche" className="overflow-hidden bg-fondo text-texto">
+      <div className="mx-auto max-w-[1268px] px-space-4 pb-space-5 pt-space-7 lg:pb-space-6 lg:pt-space-8">
+        <h1 className="mt-space-5 text-[clamp(30px,10.4vw,39px)] font-semibold leading-[1.13] tracking-[-0.035em] sm:text-balance sm:text-[58px] lg:mt-0 lg:text-[clamp(64px,6.32vw,91px)] lg:leading-[1.06]">
+          <span className="lg:block">
+            Software a la<br className="sm:hidden" />{" "}
+            <span className="max-sm:ml-space-2 max-sm:text-texto/90">medida</span>
+          </span>{" "}
+          <span className="text-texto/90 lg:ml-[11.7%] lg:block lg:text-[0.9em]">
+            de cómo<br className="sm:hidden" />{" "}
+            <span className="max-sm:ml-space-2">trabaja tu equipo</span>
+          </span>
+        </h1>
+        <p className="mt-5 max-w-[617px] text-cuerpo leading-[1.35] text-texto-suave lg:mt-space-5 lg:text-entrada lg:leading-[1.32]">
+          Creamos sistemas a partir de las tareas, las personas y las herramientas de tu negocio.
+        </p>
 
-      <div
-        className="relative mx-auto flex max-w-contenido flex-col items-center gap-space-4 px-4 pt-32 text-center sm:px-6 lg:pt-40"
-      >
-        <p className="font-mono text-etiqueta uppercase text-texto-suave">
-          TALLER DE SOFTWARE · CIUDAD DE MÉXICO
-        </p>
-        <TitularTecleado
-          texto="Software hecho con oficio. Y con arte."
-          className="max-w-[16ch] text-[44px] font-semibold leading-[1.02] tracking-[-0.035em] md:text-[72px] lg:text-display"
-        />
-        <p className="max-w-[680px] text-[19px] leading-[1.45] text-texto-suave md:text-entrada">
-          Sistemas que contestan, ordenan y trabajan por tu negocio. Desde un local en la Roma
-          hasta una empresa grande, con la misma calidad. Cada uno con su propia obra.
-        </p>
-        <div className="mt-space-2 flex w-full flex-col items-stretch gap-space-3 sm:w-auto sm:flex-row sm:items-center">
-          <Boton href="/diagnostico" variante="primario">
-            Solicitar diagnóstico
-          </Boton>
-          <Boton href="/#niveles" variante="secundario">
-            Ver los niveles
-          </Boton>
+        <Imprenta />
+
+        <div className="mt-9 flex flex-col gap-space-5 lg:mt-space-3 lg:flex-row lg:items-center lg:justify-between">
+          <div className="flex flex-col items-center gap-space-1 lg:order-last lg:flex-row lg:gap-3">
+            <Boton href="#ejemplo" variante="primario" className="min-h-[50px] w-full lg:w-auto">
+              Ver un ejemplo <FiArrowDown aria-hidden="true" className="ml-1 inline-block align-[-0.12em]" />
+            </Boton>
+            <Boton href="/diagnostico" variante="texto" flecha={false} className="lg:hidden">
+              Solicitar diagnóstico
+            </Boton>
+            <Boton href="/diagnostico" variante="secundario" className="hidden min-h-[50px] lg:inline-flex">
+              Solicitar diagnóstico
+            </Boton>
+          </div>
+          <p className="text-[15px] italic leading-[1.4] text-texto-suave lg:text-cuerpo">
+            Software hecho con oficio. Y con arte.
+            <span aria-hidden="true" className="inicio-firma-cursor ml-1.5 inline-block h-[1em] w-[0.35em] bg-acento align-[-0.15em]" />
+          </p>
         </div>
       </div>
-
-      <Ciudad className="mt-space-6 h-[220px] sm:h-auto" />
     </section>
   );
 }
