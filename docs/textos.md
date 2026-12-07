@@ -16,15 +16,16 @@ Logo · Sistemas · Productos · Galería · Nosotros · **Solicitar diagnóstic
 
 ## Sala 1 · Inicio · Literatura
 
-**Etiqueta:** TALLER DE SOFTWARE · CIUDAD DE MÉXICO
+**Titular** · Software a la medida de cómo trabaja tu equipo
 
-**Titular:** Software hecho con oficio. Y con arte.
+Creamos sistemas a partir de las tareas, las personas y las herramientas de tu negocio.
 
-Sistemas que contestan, ordenan y trabajan por tu negocio. Desde un local en la Roma hasta una empresa grande, con la misma calidad. Cada uno con su propia obra.
+**Firma** · Software hecho con oficio. Y con arte.
 
-**Solicitar diagnóstico** \[botón verde\] · Ver los niveles \[secundario, baja a la sala 4\]
+- **Ver un ejemplo** \[botón principal verde, lleva a `#ejemplo`\]
+- **Solicitar diagnóstico** \[lleva a `/diagnostico`\]
 
-&#91;El cursor escribe el titular letra por letra. Abajo, la ciudad y la luna; arriba, las estrellas. 30 oct: la luna sale del dibujo (Carlos).\]
+\[Inmediatamente debajo del hero va el ejemplo de solicitudes de varios proyectos (`#ejemplo`). Usa datos ficticios y lleva la etiqueta «Ejemplo ilustrativo · Datos ficticios».\]
 
 ## Sala 2 · El problema · Escultura
 
