@@ -43,7 +43,7 @@ Producción sirve `main` con el lote 25 (merge d75796b, PR #23): deploy de Verce
 
 En revisión local en `correccion-origen-boaz`. La portada, /nosotros, /productos y /boaz presentan Boaz como producto propio de STRING, diseñado a partir de lo que Carlos aprendió trabajando en recepción. Se retiraron las afirmaciones de uso real y sus cifras, también en la documentación vigente y los metadatos de /boaz.
 
-**Fuera del alcance de este lote:** la descripción heredada de /gym contiene «probado en un gimnasio real» en `app/gym/layout.jsx` y `app/gym/registro/page.jsx`. Queda pendiente corregir ese metadato cuando se revise el registro.
+La descripción de /gym/registro, incluidas sus fichas para compartir, resume las funciones de Boaz. El ajuste en el registro se limita a los metadatos.
 
 ## Arreglos del KB Parte 7
 

@@ -6,7 +6,7 @@ import { ubuntuMono } from "../components/boaz/fuentes";
 
 export const metadata = {
   title: { absolute: "Boaz · El sistema para gimnasios, by STRING" },
-  description: "Socios, check-in, cobros y caja para tu gimnasio, probado en un gimnasio real.",
+  description: "Socios, check-in, cobros y caja para tu gimnasio.",
 };
 
 export default function GymLayout({ children }) {

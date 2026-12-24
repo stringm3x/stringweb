@@ -270,7 +270,7 @@ Carlos Avilés (STRING) usa tu nombre, tu WhatsApp, el giro de tu negocio y lo q
 | /nosotros | Nosotros · STRING | STRING es un taller de software en Ciudad de México. La historia, el método, el equipo y la fe detrás de cada sistema. \[Lote 10.\] |
 | /diagnostico | Solicitar diagnóstico · STRING | Cuatro preguntas para saber qué necesita tu negocio. Te respondemos en un día hábil. |
 | /productos | Productos · STRING | Boaz, el sistema para gimnasios, y sistemas a la medida para negocios con local y empresas. Hechos por STRING en Ciudad de México. |
-| /gym/registro | Boaz · El sistema para gimnasios, by STRING | Descripción del registro pendiente de revisión (véase `docs/estado.md`). |
+| /gym/registro | Boaz · El sistema para gimnasios, by STRING | Socios, check-in, cobros y caja para tu gimnasio. |
 | /aviso-de-privacidad | Aviso de privacidad · STRING | Cómo usa STRING los datos que dejas en el formulario: quién es el responsable, para qué los usamos y cómo ejercer tus derechos. \[Lote 13.\] |
 | /terminos | Términos · STRING | Las condiciones para usar stringwebs.com: qué dice el sitio, qué garantizamos y qué es de STRING. \[Lote 13.\] |
 
@@ -532,7 +532,7 @@ LOS SIGUIENTES
 
 ## Boaz es el primero.
 
-Los siguientes productos nacen igual: de un sistema hecho para un negocio real, que funcionó y se volvió producto.
+Los próximos productos de STRING nacerán de necesidades reales de los negocios.
 
 \[Marco vacío con borde punteado, decorativo. Sin nombres, giros ni fechas.\]
 
@@ -568,7 +568,7 @@ Estos son ejemplos. Cada sistema que entreguemos ocupará su lugar aquí, con su
 - /nosotros: "…como Boaz, nuestro sistema para gimnasios."
 - Correo del diagnóstico, giro Gimnasio: "Es gimnasio: ofrécele Boaz."
 - Términos: "Boaz tiene sus propios términos dentro del producto."
-- /gym/registro: título "Boaz · El sistema para gimnasios, by STRING" en el lote 9b. La descripción del registro queda pendiente de revisión (véase `docs/estado.md`). /gym/gracias conserva "¡Listo!".
+- /gym/registro: título "Boaz · El sistema para gimnasios, by STRING" en el lote 9b. Descripción: "Socios, check-in, cobros y caja para tu gimnasio." /gym/gracias conserva "¡Listo!".
 - /saas y /gym/empezar: 301 a /boaz (lote 9b; en el 9a, a /productos#boaz).
 
 ## Boaz · lote 9b (aprobados el 2 nov)
@@ -1330,7 +1330,7 @@ mismo título y la misma descripción. Los precios salen de `app/lib/precios.js`
 | /tu-negocio/hoteles | Sistema para hoteles · STRING | Reservas, huéspedes y pagos en un solo lugar. Un sistema a la medida para hoteles, con el alcance que necesita tu operación. |
 | /tu-negocio/cadenas | Sistema para cadenas y franquicias · STRING | Todas tus sucursales en un solo panel. Un sistema a la medida para cadenas y franquicias, con el alcance que necesita tu operación. |
 | /boaz | Boaz · Sistema para gimnasios en México, by STRING | Boaz es un producto de STRING para digitalizar la operación de tu gimnasio: socios, check-in, cobros y caja. En pesos, sin instalación y sin límite de socios. Desde $799 al mes. |
-| /gym/registro | Registra tu gimnasio en Boaz · by STRING | Descripción del registro pendiente de revisión (véase `docs/estado.md`). |
+| /gym/registro | Registra tu gimnasio en Boaz · by STRING | Socios, check-in, cobros y caja para tu gimnasio. |
 | /nosotros | Nosotros · Carlos Avilés y el taller STRING | STRING es un taller de software en Ciudad de México. La historia, el método, el equipo y la fe detrás de cada sistema. |
 | /productos | Productos: Boaz y sistemas a la medida · STRING | Boaz, el sistema para gimnasios, y sistemas a la medida para negocios con local y empresas. Hechos por STRING en Ciudad de México. |
 | /diagnostico | Solicitar diagnóstico · STRING | Cuatro preguntas para saber qué necesita tu negocio. Te respondemos en un día hábil. |

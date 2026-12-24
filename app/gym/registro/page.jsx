@@ -8,7 +8,7 @@ import { metadatosPagina } from "@/app/lib/compartir";
 export const metadata = {
   ...metadatosPagina({
     titulo: "Registra tu gimnasio en Boaz · by STRING",
-    descripcion: "Socios, check-in, cobros y caja para tu gimnasio, probado en un gimnasio real.",
+    descripcion: "Socios, check-in, cobros y caja para tu gimnasio.",
     ruta: "/gym/registro",
   }),
   robots: { index: true, follow: true },
