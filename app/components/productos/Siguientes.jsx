@@ -13,8 +13,7 @@ export function Siguientes() {
             Boaz es el primero.
           </h2>
           <p className={CUERPO}>
-            Los siguientes productos nacen igual: de un sistema hecho para un negocio real, que funcionó y
-            se volvió producto.
+            Los próximos productos de STRING nacerán de necesidades reales de los negocios.
           </p>
         </div>
         <div aria-hidden="true" className="aspect-[224/206] w-full max-w-[240px] border border-dashed border-borde md:max-w-[360px] md:justify-self-end" />

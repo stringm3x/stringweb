@@ -5,7 +5,7 @@ import { TOTAL_FUNDADORES } from "@/app/lib/boaz-lanzamiento";
 import { BOAZ, BOAZ_FUNDADOR, IVA } from "@/app/lib/precios";
 
 export const DESCRIPCION =
-  "Socios, check-in, cobros y caja para tu gimnasio, probado en un gimnasio real. En pesos, sin instalación y sin límite de socios.";
+  "Boaz es un producto de STRING para digitalizar la operación de tu gimnasio: socios, check-in, cobros y caja. En pesos, sin instalación y sin límite de socios.";
 
 export const NOTA_PRUEBA = "Prueba de 14 días con Pro completo. Sin tarjeta.";
 

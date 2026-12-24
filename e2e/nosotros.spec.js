@@ -46,9 +46,11 @@ test("la foto de Carlos solo vive en /nosotros", async ({ page }) => {
 
 test("la sala 3 lleva la tira dibujada, sin foto", async ({ page }) => {
   await page.goto("/");
+  const tira = page.getByRole("region", { name: "Fotogramas sobre el origen de Boaz" });
+  await expect(tira).toHaveAttribute("tabindex", "0");
   await expect(
-    page.getByRole("img", {
-      name: "Tira de película con tres cuadros dibujados: la entrada del gimnasio, el mostrador del gimnasio y el sistema funcionando en una laptop.",
+    tira.getByRole("img", {
+      name: "Tres fotogramas dibujados: la entrada de un gimnasio, una recepción y una pantalla ilustrativa de Boaz en una laptop.",
     }),
   ).toHaveCount(1);
 });

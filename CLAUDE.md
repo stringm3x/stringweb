@@ -32,7 +32,7 @@ tiene su marca y STRING lo firma.
   En el sitio solo se muestra el "desde": Responde $9,500 · Organiza $21,000 · Automatiza $32,500 ·
   Controla $46,500 · Empresa se cotiza. Continuidad: Cuida · Mejora · Impulsa, desde $2,100 al mes.
   Todos con IVA incluido (4 nov); en pantalla, la etiqueta "IVA incluido" junto a cada precio.
-- **Productos:** Boaz, el sistema para gimnasios (único en producción). Barberías, clínicas y
+- **Productos:** Boaz, producto propio de STRING para digitalizar la operación de gimnasios. Barberías, clínicas y
   restaurantes no existen todavía: nunca se presentan como disponibles.
 - **Boaz Escala y Pro fundador (lote 21, decisión de Carlos, 6 nov).** Excepción a "nada que no exista aparece en
   pantalla": Escala ($1,999 al mes · $19,990 al año) aparece SOLO en `/boaz`, como "Próximamente", y no se puede
@@ -113,13 +113,13 @@ LCP < 2.5 s, CLS < 0.1, contraste ≥ 4.5:1. Si una no se cumple, se dice en el 
 
 ## La portada: siete salas en una sola página
 
-1 Inicio (literatura) · 2 El problema (escultura) · 3 El caso real (cine) ·
+1 Inicio (literatura) · 2 El problema (escultura) · 3 El origen de Boaz (cine) ·
 4 Los niveles (música, `#niveles`) · 5 La galería (pintura, `#galeria`) · 6 Cómo trabajamos
 (arquitectura, incluye el estándar de servicio) · 7 Continuidad (danza). Después: preguntas
 frecuentes, cierre y pie. Sin bloque "quién soy" en la portada: Carlos se presenta en la sala 3.
 
 Al lanzar: literatura, música y pintura completas; escultura, cine, arquitectura y danza en versión
-quieta (`public/arte/`). Sala 3 sin cifras de socios hasta recontar.
+quieta (`public/arte/`). La sala 3 cuenta cómo la experiencia de Carlos en recepción orientó el diseño de Boaz.
 
 Barra (lote 8, `docs/pagina-nivel.md`): logo · Sistemas (`/sistemas`) · Tu negocio (`/tu-negocio`, lote 11) ·
 Productos (`/productos`, lote 9a) · Nosotros · "Solicitar diagnóstico" (`/diagnostico`).
@@ -182,10 +182,9 @@ está en el repo; vive en una sola constante desde el lote 1.
 
 ## Cifras públicas
 
-Solo las de la Parte 8 del KB, tal como las usa `docs/textos.md`. Al lanzamiento:
-"En uso todos los días en el mostrador · 1 producto en producción", 5 niveles, diagnóstico
-inicial en 24 horas. **Sin cifras de socios** hasta recontar; cuando vuelvan, "X socios cargados,
-Y activos" siempre juntas. Fuente única en el código: `app/lib/stats.js`.
+Solo las de la Parte 8 del KB, tal como las usa `docs/textos.md`: 5 niveles y diagnóstico
+inicial en 24 horas. Fuente de la cifra del diagnóstico: `app/lib/stats.js`.
+Las afirmaciones sobre clientes, uso y resultados requieren evidencia verificable.
 Retiradas: "10+ clientes", "2+ años", "3 sectores", "30 % más conversión", "nadie en México".
 
 ## Voz y copy

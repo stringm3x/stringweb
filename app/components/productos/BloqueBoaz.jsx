@@ -72,16 +72,15 @@ export function BloqueBoaz() {
           <div className="flex flex-col gap-space-3">
             <h3 className={SUBTITULO}>CÓMO NACIÓ</h3>
             <p className={CUERPO}>
-              Boaz empezó como un sistema a la medida para Evolution GYM, el gimnasio de mi familia. Lo
-              construimos para su recepción: socios, cobros, entradas y caja. Lo corregimos con socios de
-              verdad, en un negocio real, y lo convertimos en un producto que cualquier gimnasio puede
-              usar.
+              Boaz es un producto propio de STRING para digitalizar la operación de los gimnasios.
+              La experiencia de Carlos Avilés en recepción ayudó a definir qué tareas debía reunir:
+              socios, entradas, cobros y caja.
             </p>
           </div>
           <div className="flex flex-col gap-space-3">
             <p className="text-cuerpo text-texto">Se llama Boaz: en hebreo, “en él hay fuerza”.</p>
             <p className="font-mono text-etiqueta uppercase text-texto-suave">
-              EN PRODUCCIÓN DESDE OCTUBRE DE 2026 · EVOLUTION GYM
+              BOAZ · PRODUCTO PROPIO DE STRING
             </p>
           </div>
         </div>

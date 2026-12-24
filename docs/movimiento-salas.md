@@ -34,9 +34,9 @@ Lo general (tokens, curva, qué se puede animar, menos movimiento) está en `doc
 | Momento | Qué se ve |
 |---|---|
 | Al entrar | La tira entra desde la derecha, como en un proyector, con los tres cuadros apagados |
-| Cuadro 1 | Se enciende la foto de Carlos |
-| Cuadro 2 | Se enciende el mostrador de Evolution GYM |
-| Cuadro 3 | Se enciende el producto; luego aparecen los créditos en Geist Mono |
+| Cuadro 1 | Se enciende el dibujo de la entrada de un gimnasio |
+| Cuadro 2 | Se enciende el dibujo de la recepción |
+| Cuadro 3 | Se enciende la pantalla ilustrativa de Boaz; luego aparecen los créditos en Geist Mono |
 
 - **Tipo:** sigue al dedo. La entrada en `--dur-lento`; cada cambio de cuadro es seco, como un corte de plano (`steps(1)`).
 - **Capas:** la tira y una capa de oscuridad por cuadro, que se apaga con `opacity`.

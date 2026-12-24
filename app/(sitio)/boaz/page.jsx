@@ -134,17 +134,16 @@ function ComoNacio() {
           <div>
             <p className={`${ETIQUETA_BOAZ} mb-5`}>CÓMO NACIÓ</p>
             <h2 id="boaz-t3" className={H2} style={ARCHIVO}>
-              Nació en el mostrador de un gimnasio real.
+              Diseñado para la operación diaria.
             </h2>
           </div>
           <div className="md:pt-11">
             <p className="text-[19px] leading-[1.5]">
-              Boaz empezó como un sistema a la medida para Evolution GYM, el gimnasio de mi familia. Lo
-              construimos para su recepción: socios, cobros, entradas y caja. Lo corregimos con socios de
-              verdad y lo convertimos en un producto que cualquier gimnasio puede usar. Se llama Boaz: en
-              hebreo, “en él hay fuerza”.
+              Trabajar en la recepción de un gimnasio le permitió a Carlos Avilés conocer de cerca
+              sus procesos: socios, entradas, cobros y caja. En STRING diseñamos Boaz para reunir
+              esas tareas en un solo sistema. Se llama Boaz: en hebreo, “en él hay fuerza”.
             </p>
-            <p className={`${ETIQUETA_BOAZ} mt-7 !text-texto`}>EN PRODUCCIÓN DESDE OCTUBRE DE 2026 · EVOLUTION GYM</p>
+            <p className={`${ETIQUETA_BOAZ} mt-7 !text-texto`}>BOAZ · PRODUCTO PROPIO DE STRING</p>
           </div>
         </div>
       </div>
