@@ -14,7 +14,7 @@ export default async function ProtegidoLayout({ children }) {
   return (
     <Captura>
       <BarraInterna salir={salir} textosConfirmar={TEXTOS.confirmar} />
-      <main className="mx-auto w-full max-w-[640px] px-4 py-space-5">{children}</main>
+      <main className="mx-auto w-full max-w-[640px] px-4 py-space-5 has-[#cotizador]:max-w-6xl">{children}</main>
     </Captura>
   );
 }

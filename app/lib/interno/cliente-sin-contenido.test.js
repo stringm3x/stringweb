@@ -18,7 +18,7 @@ const PROHIBIDOS = [
   "app/lib/interno/diagnostico/ofertas.js",
   "app/lib/interno/llamada/guion.js",
 ];
-const PROHIBIDA_CARPETA = "app/lib/interno/llamada/nichos/";
+const CARPETAS_PROHIBIDAS = ["app/lib/interno/llamada/nichos/", "app/lib/interno/cotizador/"];
 
 const sinComentarios = (t) =>
   t
@@ -76,6 +76,7 @@ describe("ningún componente de cliente arrastra contenido ni precios de /intern
       "app/(interno)/interno/(protegido)/diagnostico/PasoNivel.jsx",
       "app/(interno)/interno/(protegido)/diagnostico/llamada/Llamada.jsx",
       "app/muestrario/diagnostico/Banco.jsx",
+      "app/(interno)/interno/(protegido)/cotizador/Cotizador.jsx",
     ]) {
       expect(rutas).toContain(r);
     }
@@ -85,7 +86,7 @@ describe("ningún componente de cliente arrastra contenido ni precios de /intern
     const fallas = CLIENTE.flatMap((r) =>
       [...alcanzables(r)]
         .map(relativo)
-        .filter((a) => PROHIBIDOS.includes(a) || a.startsWith(PROHIBIDA_CARPETA))
+        .filter((a) => PROHIBIDOS.includes(a) || CARPETAS_PROHIBIDAS.some((carpeta) => a.startsWith(carpeta)))
         .map((a) => `${relativo(r)} → ${a}`),
     );
     expect(fallas).toEqual([]);

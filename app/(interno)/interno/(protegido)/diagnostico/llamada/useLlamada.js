@@ -6,7 +6,7 @@ import { useCallback, useEffect, useState } from "react";
 // en sessionStorage, para que una recarga accidental no las borre. Nada en el
 // almacenamiento que dura, en cookies ni en el servidor. Se borran al tocar "Terminar
 // llamada" (con confirmación), al salir de /interno y al cerrar la pestaña.
-// Es el ÚNICO archivo de /interno que toca sessionStorage
+// Es el único archivo del diagnóstico que toca sessionStorage
 // (sin-guardar.test.js lo revisa).
 
 const CLAVE = "interno-llamada";

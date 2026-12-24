@@ -32,13 +32,32 @@ test("el banco del diagnóstico (/muestrario/diagnostico) da 404 en producción 
   expect(await res.text()).not.toMatch(/Nada de esto se guarda/);
 });
 
-test("/interno y rutas que no existen también van a la entrada", async ({ request }) => {
-  for (const ruta of ["/interno", "/interno/no-existe"]) {
+test("/interno, el cotizador y rutas que no existen van a la entrada sin sesión", async ({ request }) => {
+  for (const ruta of ["/interno", "/interno/no-existe", "/interno/cotizador", "/interno/cotizador/sesion"]) {
     const res = await request.get(ruta, { maxRedirects: 0 });
     expect([307, 308], ruta).toContain(res.status());
     expect(new URL(res.headers().location, "http://x").pathname, ruta).toBe("/interno/entrar");
     cabecerasPrivadas(res, ruta);
   }
+});
+
+test("el cotizador exige sesión también para enviar datos", async ({ request }) => {
+  const res = await request.post("/interno/cotizador", {
+    maxRedirects: 0,
+    form: { "horas-desarrollo": "4" },
+  });
+  expect(res.status()).toBe(307);
+  expect(new URL(res.headers().location, "http://x").pathname).toBe("/interno/entrar");
+  cabecerasPrivadas(res, "POST de /interno/cotizador");
+});
+
+test("la entrada limpia el borrador de la misma pestaña al rechazar una sesión", async ({ page }) => {
+  await page.goto("/interno/entrar");
+  await page.evaluate(() => sessionStorage.setItem("interno-cotizador-v1", '{"huella":"de-prueba","entradas":{},"cantidad":2}'));
+  await page.goto("/interno/cotizador");
+  await expect(page).toHaveURL(/\/interno\/entrar$/);
+  await expect.poll(() => page.evaluate(() => sessionStorage.getItem("interno-cotizador-v1"))).toBeNull();
+  await expect(page.getByRole("heading", { name: "Cotizador de STRING" })).toHaveCount(0);
 });
 
 test("/interno/entrar responde con X-Robots-Tag noindex y Cache-Control no-store", async ({ request }) => {
@@ -116,6 +135,10 @@ test("ningún archivo de .next/static trae precios internos ni textos de /intern
     "$7,500",
     "BOCETO",
     "EMPRESA_MINIMO",
+    // Supuestos y cálculo del cotizador.
+    "COTIZADOR_SUPUESTOS",
+    "costoMensual",
+    "divisorVenta",
     // Textos de la herramienta del lote 20.
     "nunca menos de",
     "Te dejan plantado",

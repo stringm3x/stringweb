@@ -3,6 +3,7 @@ import { ETIQUETA } from "@/app/components/salas/estilos";
 import { pasoDeEntrada } from "@/app/lib/interno/entrada";
 import { entrar, verificar } from "../acciones";
 import { BotonEnviar } from "../BotonEnviar";
+import { LimpiarBorrador } from "./LimpiarBorrador";
 
 // Textos de docs/textos.md § Interno.
 export const metadata = { title: "Entrar" };
@@ -20,6 +21,7 @@ export default async function EntrarPage({ searchParams }) {
 
   return (
     <main className="mx-auto flex min-h-screen w-full max-w-[420px] flex-col justify-center px-4 py-space-6">
+      <LimpiarBorrador />
       <p className={ETIQUETA}>STRING · Interno</p>
       <h1 className="mt-space-2 text-subtitulo">Entrar</h1>
 

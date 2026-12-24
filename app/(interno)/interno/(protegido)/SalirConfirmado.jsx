@@ -3,6 +3,7 @@
 import { useRef, useState } from "react";
 import { Boton } from "@/app/components/ui/Boton";
 import { useCaptura } from "./Captura";
+import { borrarBorradorCotizador } from "./cotizador/borrador";
 import { Confirmar } from "./diagnostico/Confirmar";
 import { borrarLlamada } from "./diagnostico/llamada/useLlamada";
 
@@ -14,18 +15,20 @@ export function SalirConfirmado({ accion, textosConfirmar }) {
   const { hayDatos, setHayDatos } = useCaptura();
   const [preguntando, setPreguntando] = useState(false);
   const formulario = useRef(null);
+  const confirmado = useRef(false);
 
   return (
     <form
       ref={formulario}
       action={accion}
       onSubmit={(evento) => {
-        if (hayDatos) {
+        if (hayDatos && !confirmado.current) {
           evento.preventDefault();
           setPreguntando(true);
           return;
         }
         borrarLlamada();
+        borrarBorradorCotizador();
       }}
     >
       <Boton variante="secundario" type="submit" compacto>
@@ -36,11 +39,10 @@ export function SalirConfirmado({ accion, textosConfirmar }) {
         textos={textosConfirmar}
         onCancelar={() => setPreguntando(false)}
         onConfirmar={() => {
+          confirmado.current = true;
           setPreguntando(false);
           setHayDatos(false);
-          borrarLlamada();
-          // Sin datos ya no se intercepta: se envía de verdad.
-          queueMicrotask(() => formulario.current?.requestSubmit());
+          formulario.current?.requestSubmit();
         }}
       />
     </form>
