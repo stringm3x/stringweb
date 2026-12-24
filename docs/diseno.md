@@ -160,7 +160,7 @@ Referencia viva: lienzo STRING — Territorios, página Premium, tablero Premium
 
 ## La página
 
-**El sitio son siete salas, cada una hecha con el lenguaje de una de las siete bellas artes.** El cursor ya era literatura, las cuerdas música y la ciudad con la galería pintura; las otras cuatro artes dan forma al problema, al caso, al proceso y a la continuidad. Guiño de casa: el Palacio de Bellas Artes está en la ciudad dibujada.
+**El sitio son siete salas, cada una hecha con el lenguaje de una de las siete bellas artes.** El cursor ya era literatura, las cuerdas música y la ciudad con la galería pintura; las otras cuatro artes dan forma al problema, al origen de Boaz, al proceso y a la continuidad. Guiño de casa: el Palacio de Bellas Artes está en la ciudad dibujada.
 
 Arriba va la **barra superior** (noche): logo, Sistemas · Productos · Galería · Nosotros, y el botón "Solicitar diagnóstico". Luego, las salas, en noche; solo la galería va sobre pared clara, para que el arte respire (desde el 2 nov, la sala 6 también va en noche):
 
@@ -168,7 +168,7 @@ Arriba va la **barra superior** (noche): logo, Sistemas · Productos · Galería
 | --- | --- | --- | --- |
 | 1 · Inicio (noche) | Literatura | Qué hacemos y para quién | Etiqueta "Taller de software · Ciudad de México". El cursor escribe el titular: "Software hecho con oficio. Y con arte." Línea de apoyo y dos botones. Abajo la ciudad y la luna; arriba las estrellas |
 | 2 · El problema (noche) | Escultura | "No es falta de demanda. Es falta de sistema." | Un bloque en línea que se talla al bajar: el sistema quita lo que sobra |
-| 3 · El caso real (noche) | Cine | La historia de Evolution GYM y sus cifras autorizadas | Fotogramas al hacer scroll; las cifras en Geist Mono, como créditos |
+| 3 · El origen de Boaz (noche) | Cine | La experiencia de Carlos en recepción que orientó el diseño de Boaz | Fotogramas ilustrativos al hacer scroll; créditos en Geist Mono |
 | 4 · Los niveles (noche) | Música | Responde · Organiza · Automatiza · Controla · Empresa | Entrada: "Arte y calidad no están peleados." Cada nivel es una cuerda que suena al tocarla (si el visitante enciende el sonido), con una viñeta en línea de sus artes acumuladas (ver abajo) |
 | 5 · La galería (pared) | Pintura | La obra de cada sistema | "Cada sistema tiene su arte." Tres marcos: STRING, Boaz y "Tu negocio", vacío, esperando la obra del cliente |
 | 6 · Cómo trabajamos (noche) | Arquitectura | Proceso, el boceto y el estándar de servicio | El proceso como edificio dibujado a mano: cimientos, estructura, entrega. A mano, nunca con regla: el plano técnico es de Boaz |
@@ -195,7 +195,7 @@ Después de las salas, sin arte nuevo: **quién soy**, **preguntas**, el **cierr
 **Reglas de las salas:**
 
 - Un arte por sala, nunca los siete mezclados.
-- Todo en dibujo de línea, como la ciudad: nada de 3D ni video. **Una sola excepción: la foto real de Carlos en la sala 3**, junto a la historia de Evolution GYM (decidido 28 oct). La gente le compra a una persona; es la única foto del sitio.
+- Todo en dibujo de línea, como la ciudad: nada de 3D ni video. **Una sola excepción: la foto de Carlos en /nosotros**, donde cuenta la historia de STRING. La sala 3 usa una tira dibujada.
 - Sin las siete artes, el sitio sigue vendiendo.
 - **Lanzamiento:** literatura, música y pintura salen completas. Escultura, cine, arquitectura y danza salen en versión sencilla (dibujo quieto y su texto) y se animan después.
 
@@ -248,6 +248,5 @@ Cada sistema a la medida también lleva su arte. Es parte del servicio: el clien
 - [ ] ~~Elegir el arte de Boaz para su marco~~ **Hecho 28 oct:** la lámina (plano técnico sobre papel con la mancha azul). **30 oct (lote 9a):** el cuadro pasa a la escena real de la columna con el disco
 - [ ] Decidir si el sonido se queda en el sitio real
 - [ ] Dibujar en versión sencilla las cuatro salas nuevas: escultura, cine, arquitectura y danza
-- [ ] Recontar las cifras de Evolution GYM antes de publicar
 
 **Después:** con este documento aprobado, el sitio se rehace con la identidad nueva. Las instrucciones para Claude Code salen de aquí, en el chat de desarrollo.

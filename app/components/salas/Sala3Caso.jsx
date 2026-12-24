@@ -1,16 +1,11 @@
 import Link from "next/link";
-import { SAAS_EN_PRODUCCION } from "@/app/lib/stats";
 import { Escenario } from "./Escenario";
 import { CUERPO, ENLACE, ETIQUETA, SALA, TITULAR } from "./estilos";
 
-// Sala 3 · El caso real · Cine (docs/textos.md). La tira de tres fotogramas
-// dibujados (la entrada del gimnasio, el mostrador y el producto; la foto de
-// Carlos vive en /nosotros desde el lote 10) y los créditos en Geist Mono. Sin
-// cifras de socios hasta recontar. "La historia se cuenta cuadro por
-// cuadro": la tira entra desde la derecha y los cuadros se encienden con
-// corte seco al bajar; luego los créditos (app/salas.css, .cine). Con menos
-// movimiento, los tres encendidos.
-const CREDITOS = `EN USO TODOS LOS DÍAS EN EL MOSTRADOR · ${SAAS_EN_PRODUCCION} PRODUCTO EN PRODUCCIÓN`;
+// Sala 3 · El origen de Boaz · Cine (docs/textos.md). La tira ilustra el
+// contexto del producto. Entra desde la derecha y los fotogramas se encienden
+// al bajar; luego aparecen los créditos (app/salas.css, .cine). Con menos
+// movimiento, los tres quedan encendidos.
 
 // Los tres cuadros completos, con su borde, para apagarlos (x = 32, 400, 764).
 const CUADROS = ["3.0%", "35.3%", "67.2%"];
@@ -24,13 +19,12 @@ export function Sala3Caso() {
     <section data-theme="noche" className={`${SALA} overflow-x-clip`}>
       <div className="mx-auto flex max-w-contenido flex-col gap-space-5">
         <div className="flex max-w-[760px] flex-col gap-space-4">
-          <p className={ETIQUETA}>EL CASO REAL</p>
-          <h2 className={TITULAR}>Probado en un negocio real.</h2>
+          <p className={ETIQUETA}>EL ORIGEN</p>
+          <h2 className={TITULAR}>La experiencia detrás de Boaz.</h2>
           <p className={CUERPO}>
-            Soy Carlos Avilés, desarrollador y fundador de STRING. Evolution GYM es el gimnasio
-            de mi familia: ahí construí su sistema y lo probamos en el mostrador, con socios de
-            verdad. Funcionó, y se volvió un producto: Boaz, el sistema para gimnasios de STRING. Cada
-            sistema que hacemos lo reviso yo antes de entregarlo.{" "}
+            Soy Carlos Avilés, desarrollador y fundador de STRING. Trabajé en la recepción de un
+            gimnasio y ahí conocí de cerca su operación. Esa experiencia guio el diseño de Boaz, nuestro
+            sistema para gimnasios. Cada sistema que hacemos lo reviso yo antes de entregarlo.{" "}
             <Link href="/nosotros" className={`font-semibold ${ENLACE}`}>
               Conoce la historia
             </Link>
@@ -43,7 +37,7 @@ export function Sala3Caso() {
           <div className="cine-entra">
             <div
               role="region"
-              aria-label="Fotogramas del caso real"
+              aria-label="Fotogramas sobre el origen de Boaz"
               tabIndex={0}
               data-tira
               className="-mx-4 overflow-x-auto px-4 sm:mx-0 sm:px-0"
@@ -56,7 +50,7 @@ export function Sala3Caso() {
                   height={300}
                   loading="lazy"
                   decoding="async"
-                  alt="Tira de película con tres cuadros dibujados: la entrada del gimnasio, el mostrador del gimnasio y el sistema funcionando en una laptop."
+                  alt="Tres fotogramas dibujados: la entrada de un gimnasio, una recepción y una pantalla ilustrativa de Boaz en una laptop."
                   className="block h-auto w-full"
                 />
                 {CUADROS.map((left, i) => (
@@ -74,7 +68,9 @@ export function Sala3Caso() {
           {CENTINELAS.map((top) => (
             <span key={top} data-centinela aria-hidden="true" className="absolute inset-x-0 h-px" style={{ top }} />
           ))}
-          <p className="cine-creditos font-mono text-etiqueta uppercase text-texto-suave">{CREDITOS}</p>
+          <p className="cine-creditos font-mono text-etiqueta uppercase text-texto-suave">
+            BOAZ · PRODUCTO PROPIO DE STRING
+          </p>
         </Escenario>
       </div>
     </section>

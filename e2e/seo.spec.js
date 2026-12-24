@@ -56,6 +56,18 @@ test("favicon: /favicon.ico y el PNG de 48 px responden", async ({ page, request
   expect((await request.get(await png.getAttribute("href"))).status()).toBe(200);
 });
 
+test("/boaz describe el producto en SEO y JSON-LD", async ({ page }) => {
+  const [boaz] = await bloques(page, "/boaz");
+  expect(boaz.description).toContain("producto de STRING para digitalizar la operación");
+  for (const selector of [
+    'meta[name="description"]',
+    'meta[property="og:description"]',
+    'meta[name="twitter:description"]',
+  ]) {
+    await expect(page.locator(selector)).toHaveAttribute("content", `${boaz.description} Desde $799 al mes.`);
+  }
+});
+
 test("/boaz comparte su propia imagen", async ({ page, request }) => {
   await page.goto("/boaz");
   const og = await page.locator('meta[property="og:image"]').getAttribute("content");

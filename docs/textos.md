@@ -46,19 +46,19 @@ Tus clientes te escriben por Instagram y WhatsApp. En el camino se pierden:
 
 &#91;Cada línea aparece mientras el bloque se talla al bajar.\]
 
-## Sala 3 · El caso real · Cine
+## Sala 3 · El origen de Boaz · Cine
 
-**Etiqueta:** EL CASO REAL
+**Etiqueta:** EL ORIGEN
 
-**Titular:** Probado en un negocio real. \[Cambio del 30 oct: antes "Lo probamos en casa primero."\]
+**Titular:** La experiencia detrás de Boaz.
 
-&#91;Foto real de Carlos, la única foto del sitio. Pendiente: que Carlos la mande.\] \[Lote 10 (2 nov): la foto sale de la sala 3 y pasa a /nosotros. En su lugar, la tira queda toda dibujada; ver § Nosotros · lote 10.\]
+\[Tira de tres fotogramas ilustrativos. La foto de Carlos está en /nosotros.\]
 
-Soy Carlos Avilés, desarrollador y fundador de STRING. Evolution GYM es el gimnasio de mi familia: ahí construí su sistema y lo probamos en el mostrador, con socios de verdad. Funcionó, y se volvió un producto: Boaz, el sistema para gimnasios de STRING. Cada sistema que hacemos lo reviso yo antes de entregarlo. **Conoce la historia** \[enlace a /nosotros\]
+Soy Carlos Avilés, desarrollador y fundador de STRING. Trabajé en la recepción de un gimnasio y ahí conocí de cerca su operación. Esa experiencia guio el diseño de Boaz, nuestro sistema para gimnasios. Cada sistema que hacemos lo reviso yo antes de entregarlo. **Conoce la historia** \[enlace a /nosotros\]
 
-**EN USO TODOS LOS DÍAS EN EL MOSTRADOR · 1 PRODUCTO EN PRODUCCIÓN**
+**BOAZ · PRODUCTO PROPIO DE STRING**
 
-&#91;En Geist Mono, como créditos al final de los fotogramas. Sin cifras de socios al lanzamiento: faltan 15 por registrar. Cuando estén, se recuentan y se agregan "X socios cargados, Y activos".\]
+\[En Geist Mono, como créditos al final de los fotogramas. Región desplazable con teclado: «Fotogramas sobre el origen de Boaz».\]
 
 ## Sala 4 · Los niveles · Música
 
@@ -144,11 +144,7 @@ Un sistema no se entrega y se olvida. Lo cuidamos cada mes: que funcione, que es
 
 ## /nosotros
 
-\[Lote 10: lo sustituye § Nosotros · lote 10. Lo de abajo queda como historia.\]
-
-&#91;En la portada ya no hay bloque "quién soy": Carlos se presenta en la sala 3, junto a Evolution GYM. Aquí va la historia completa.\]
-
-STRING empezó haciendo sistemas para negocios. Luego construí uno para Evolution GYM, el gimnasio de mi familia. Lo usamos en el mostrador todos los días, lo corregimos con socios de verdad, y se volvió un producto.
+\[Versión anterior al lote 10. Para la historia vigente, véase § Nosotros · lote 10. Carlos se presenta también en la sala 3 de la portada.\]
 
 Hoy STRING hace dos cosas: sistemas a la medida para negocios con local y empresas, y productos propios para un giro, como Boaz, nuestro sistema para gimnasios. Lo que aprendemos en uno mejora al otro.
 
@@ -274,7 +270,7 @@ Carlos Avilés (STRING) usa tu nombre, tu WhatsApp, el giro de tu negocio y lo q
 | /nosotros | Nosotros · STRING | STRING es un taller de software en Ciudad de México. La historia, el método, el equipo y la fe detrás de cada sistema. \[Lote 10.\] |
 | /diagnostico | Solicitar diagnóstico · STRING | Cuatro preguntas para saber qué necesita tu negocio. Te respondemos en un día hábil. |
 | /productos | Productos · STRING | Boaz, el sistema para gimnasios, y sistemas a la medida para negocios con local y empresas. Hechos por STRING en Ciudad de México. |
-| /gym/registro | Boaz · El sistema para gimnasios, by STRING | Socios, check-in, cobros y caja para tu gimnasio, probado en un gimnasio real. |
+| /gym/registro | Boaz · El sistema para gimnasios, by STRING | Descripción del registro pendiente de revisión (véase `docs/estado.md`). |
 | /aviso-de-privacidad | Aviso de privacidad · STRING | Cómo usa STRING los datos que dejas en el formulario: quién es el responsable, para qué los usamos y cómo ejercer tus derechos. \[Lote 13.\] |
 | /terminos | Términos · STRING | Las condiciones para usar stringwebs.com: qué dice el sitio, qué garantizamos y qué es de STRING. \[Lote 13.\] |
 
@@ -347,7 +343,7 @@ El texto actual de /saas se queda. Solo cambia: "STRING GYM" pasa a "El sistema 
 | --- | --- |
 | Ciudad del inicio | Dibujo de la Ciudad de México de noche, trazada en una sola línea. \[30 oct: sin la luna verde, que sale del dibujo (Carlos).\] |
 | Sala 2 | Dibujo de un celular con una lista ordenada que sale tallado de un bloque de mármol. |
-| Sala 3 | Tira de película con tres cuadros dibujados: la entrada del gimnasio, el mostrador del gimnasio y el sistema funcionando en una laptop. \[Lote 10.\] |
+| Sala 3 | Tres fotogramas dibujados: la entrada de un gimnasio, una recepción y una pantalla ilustrativa de Boaz en una laptop. \[Lote 10.\] |
 | Foto de Carlos | Carlos Avilés, fundador de STRING \[Lote 10: solo en /nosotros.\] |
 | Viñetas de los niveles | \[Decorativas: sin texto alternativo; el nombre del nivel ya lo dice.\] |
 | Sala 5 | Tres cuadros con marco dorado en una galería: la ciudad de STRING, el plano de Boaz, el sistema para gimnasios, y un lienzo en blanco para tu negocio. |
@@ -503,9 +499,9 @@ Con Boaz, tu gimnasio sabe cuánto entra, ve quién se le va antes de que se vay
 
 LA LÁMINA DE BOAZ · PLANO TÉCNICO SOBRE PAPEL \[pie de la lámina, en Geist Mono\]
 
-**CÓMO NACIÓ** Boaz empezó como un sistema a la medida para Evolution GYM, el gimnasio de mi familia. Lo construimos para su recepción: socios, cobros, entradas y caja. Lo corregimos con socios de verdad, en un negocio real, y lo convertimos en un producto que cualquier gimnasio puede usar.
+**CÓMO NACIÓ** Boaz es un producto propio de STRING para digitalizar la operación de los gimnasios. La experiencia de Carlos Avilés en recepción ayudó a definir qué tareas debía reunir: socios, entradas, cobros y caja.
 
-Se llama Boaz: en hebreo, “en él hay fuerza”. EN PRODUCCIÓN DESDE OCTUBRE DE 2026 · EVOLUTION GYM
+Se llama Boaz: en hebreo, “en él hay fuerza”. BOAZ · PRODUCTO PROPIO DE STRING
 
 **LO QUE HACE HOY**
 
@@ -572,7 +568,7 @@ Estos son ejemplos. Cada sistema que entreguemos ocupará su lugar aquí, con su
 - /nosotros: "…como Boaz, nuestro sistema para gimnasios."
 - Correo del diagnóstico, giro Gimnasio: "Es gimnasio: ofrécele Boaz."
 - Términos: "Boaz tiene sus propios términos dentro del producto."
-- /gym/registro: título "Boaz · El sistema para gimnasios, by STRING" y descripción "Socios, check-in, cobros y caja para tu gimnasio, probado en un gimnasio real." /gym/gracias conserva "¡Listo!". El cuerpo de /gym cambia en el lote 9b.
+- /gym/registro: título "Boaz · El sistema para gimnasios, by STRING" en el lote 9b. La descripción del registro queda pendiente de revisión (véase `docs/estado.md`). /gym/gracias conserva "¡Listo!".
 - /saas y /gym/empezar: 301 a /boaz (lote 9b; en el 9a, a /productos#boaz).
 
 ## Boaz · lote 9b (aprobados el 2 nov)
@@ -582,7 +578,7 @@ Estos son ejemplos. Cada sistema que entreguemos ocupará su lugar aquí, con su
 ### /boaz · encabezado
 
 Título: Boaz · El sistema para gimnasios, by STRING
-Descripción: Socios, check-in, cobros y caja para tu gimnasio, probado en un gimnasio real. En pesos, sin instalación y sin límite de socios.
+Descripción: Boaz es un producto de STRING para digitalizar la operación de tu gimnasio: socios, check-in, cobros y caja. En pesos, sin instalación y sin límite de socios.
 Etiqueta: EL SISTEMA PARA GIMNASIOS
 Titular: \[logotipo de Boaz\] Sabe cuánto entra. Ve quién se va.
 Entrada: Boaz es el sistema con el que tu gimnasio sabe cuánto entra, ve quién se le va antes de que se vaya y le da a sus socios una razón para volver. En pesos, sin instalación y sin límite de socios.
@@ -623,9 +619,9 @@ Sellos \[mono\]: Sin límite de socios · Sin instalación · Sin equipo especia
 ### /boaz · cómo nació
 
 Etiqueta: CÓMO NACIÓ
-Titular: Nació en el mostrador de un gimnasio real.
-Boaz empezó como un sistema a la medida para Evolution GYM, el gimnasio de mi familia. Lo construimos para su recepción: socios, cobros, entradas y caja. Lo corregimos con socios de verdad y lo convertimos en un producto que cualquier gimnasio puede usar. Se llama Boaz: en hebreo, “en él hay fuerza”.
-\[mono\] EN PRODUCCIÓN DESDE OCTUBRE DE 2026 · EVOLUTION GYM
+Titular: Diseñado para la operación diaria.
+Trabajar en la recepción de un gimnasio le permitió a Carlos Avilés conocer de cerca sus procesos: socios, entradas, cobros y caja. En STRING diseñamos Boaz para reunir esas tareas en un solo sistema. Se llama Boaz: en hebreo, “en él hay fuerza”.
+\[mono\] BOAZ · PRODUCTO PROPIO DE STRING
 
 ### /boaz · planes (id="planes")
 
@@ -769,14 +765,14 @@ Foto: proporción 5:6, borde de 1 px. Pie en mono: CARLOS AVILÉS · FUNDADOR ·
 Etiqueta: 01 · LA HISTORIA
 Titular: Empezamos haciendo sistemas para negocios.
 
-STRING empezó construyendo sistemas para negocios con local. Luego hice uno para Evolution GYM, el gimnasio de mi familia. Lo usamos en recepción, lo corregimos con socios de verdad y se volvió Boaz, nuestro primer producto.
+STRING empezó construyendo sistemas para negocios con local. Trabajar en la recepción de un gimnasio me enseñó cómo se registran socios, se controlan entradas y se lleva la caja. Esa experiencia guio el diseño de Boaz, nuestro primer producto.
 
 Hoy STRING hace dos cosas: sistemas a la medida para negocios y empresas, y productos propios para un giro. Lo que aprendemos en uno mejora al otro.
 
 \[Línea de tiempo dibujada: una línea con cuatro nodos, el último relleno en verde, con texto real en HTML debajo.\]
 - EL INICIO — Sistemas a la medida para negocios.
-- EVOLUTION GYM — Un sistema para el gimnasio de mi familia, probado en su mostrador.
-- OCTUBRE DE 2026 — Boaz entra a producción.
+- EN RECEPCIÓN — Carlos conoce la operación de un gimnasio.
+- BOAZ — El primer producto propio de STRING.
 - HOY \[en verde\] — Dos líneas: productos propios y sistemas a la medida.
 
 ### /nosotros · 02 · el método (id="metodo")
@@ -829,9 +825,9 @@ Etiqueta: 04 · LA FE
 
 ### Sala 3 · la tira sin foto
 
-\[Sale la foto. La tira queda con tres cuadros dibujados en línea, a mano, con perspectiva y sombra rayada, como los dibujos del lote 8. Sin personas reales ni logotipo del gimnasio. Cuadro 1: la entrada del gimnasio. Cuadro 2: el mostrador de Evolution GYM, redibujado en línea. Cuadro 3: el sistema en una laptop, sin cambio (Carlos, 2 nov). El texto de la sala no cambia.\]
+\[La tira queda con tres cuadros ilustrativos en línea, a mano, con perspectiva y sombra rayada. Cuadro 1: la entrada de un gimnasio. Cuadro 2: una recepción. Cuadro 3: una pantalla ilustrativa de Boaz en una laptop.\]
 
-Texto alternativo: Tira de película con tres cuadros dibujados: la entrada del gimnasio, el mostrador del gimnasio y el sistema funcionando en una laptop.
+Texto alternativo: Tres fotogramas dibujados: la entrada de un gimnasio, una recepción y una pantalla ilustrativa de Boaz en una laptop.
 
 ## Tu negocio · lote 11 (aprobados el 2 nov)
 
@@ -1281,7 +1277,6 @@ Viven en cada ficha (`prioridades[].resumen`).
 
 - [x] **Foto de Carlos** en la sala 3: foto real (falta que la mande).
 - [x] **Correo y WhatsApp:** stringwebmx@gmail.com y el número de STRING del sitio actual.
-- [x] **Cifras de Evolution GYM:** sin cifras al lanzamiento; se agregan cuando estén los 15 socios que faltan.
 - [x] **Arte de Boaz** en la galería: la lámina.
 - [x] **Nombres de la continuidad:** Cuida · Mejora · Impulsa.
 - [x] **Formulario de diagnóstico:** cuatro campos y botón de WhatsApp aparte.
@@ -1334,8 +1329,8 @@ mismo título y la misma descripción. Los precios salen de `app/lib/precios.js`
 | /tu-negocio/escuelas | Sistema para escuelas y academias · STRING | Inscripciones, pagos y avisos sin papeles. Un sistema a la medida para escuelas y academias, con el alcance que necesita tu operación. |
 | /tu-negocio/hoteles | Sistema para hoteles · STRING | Reservas, huéspedes y pagos en un solo lugar. Un sistema a la medida para hoteles, con el alcance que necesita tu operación. |
 | /tu-negocio/cadenas | Sistema para cadenas y franquicias · STRING | Todas tus sucursales en un solo panel. Un sistema a la medida para cadenas y franquicias, con el alcance que necesita tu operación. |
-| /boaz | Boaz · Sistema para gimnasios en México, by STRING | Socios, check-in, cobros y caja para tu gimnasio, probado en un gimnasio real. En pesos, sin instalación y sin límite de socios. Desde $799 al mes. |
-| /gym/registro | Registra tu gimnasio en Boaz · by STRING | Socios, check-in, cobros y caja para tu gimnasio, probado en un gimnasio real. |
+| /boaz | Boaz · Sistema para gimnasios en México, by STRING | Boaz es un producto de STRING para digitalizar la operación de tu gimnasio: socios, check-in, cobros y caja. En pesos, sin instalación y sin límite de socios. Desde $799 al mes. |
+| /gym/registro | Registra tu gimnasio en Boaz · by STRING | Descripción del registro pendiente de revisión (véase `docs/estado.md`). |
 | /nosotros | Nosotros · Carlos Avilés y el taller STRING | STRING es un taller de software en Ciudad de México. La historia, el método, el equipo y la fe detrás de cada sistema. |
 | /productos | Productos: Boaz y sistemas a la medida · STRING | Boaz, el sistema para gimnasios, y sistemas a la medida para negocios con local y empresas. Hechos por STRING en Ciudad de México. |
 | /diagnostico | Solicitar diagnóstico · STRING | Cuatro preguntas para saber qué necesita tu negocio. Te respondemos en un día hábil. |

@@ -33,8 +33,8 @@ const INDICE = [
 
 const LINEA_DE_TIEMPO = [
   { cuando: "EL INICIO", que: "Sistemas a la medida para negocios." },
-  { cuando: "EVOLUTION GYM", que: "Un sistema para el gimnasio de mi familia, probado en su mostrador." },
-  { cuando: "OCTUBRE DE 2026", que: "Boaz entra a producción." },
+  { cuando: "EN RECEPCIÓN", que: "Carlos conoce la operación de un gimnasio." },
+  { cuando: "BOAZ", que: "El primer producto propio de STRING." },
   { cuando: "HOY", que: "Dos líneas: productos propios y sistemas a la medida." },
 ];
 
@@ -169,9 +169,9 @@ export default function NosotrosPage() {
             <h2 className={TITULAR}>Empezamos haciendo sistemas para negocios.</h2>
             <div className={`flex flex-col gap-space-4 ${CUERPO}`}>
               <p>
-                STRING empezó construyendo sistemas para negocios con local. Luego hice uno para
-                Evolution GYM, el gimnasio de mi familia. Lo usamos en recepción, lo corregimos con
-                socios de verdad y se volvió Boaz, nuestro primer producto.
+                STRING empezó construyendo sistemas para negocios con local. Trabajar en la recepción de
+                un gimnasio me enseñó cómo se registran socios, se controlan entradas y se lleva la caja.
+                Esa experiencia guio el diseño de Boaz, nuestro primer producto.
               </p>
               <p>
                 Hoy STRING hace dos cosas: sistemas a la medida para negocios y empresas, y productos

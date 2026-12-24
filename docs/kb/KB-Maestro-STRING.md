@@ -54,9 +54,9 @@ STRING es **la casa**: la madre de todos los productos. Cada producto tiene nomb
 
 > Construyo el software con el que opero mi propio negocio.
 
-STRING nació haciendo sistemas para clientes. Construyó uno para un gimnasio que conocía desde dentro, y se volvió un producto. Mismo arco que 37signals con Basecamp: el estudio crea su producto y el producto se vuelve el negocio.
+STRING nació haciendo sistemas para clientes y después creó su primer producto propio. Mismo arco que 37signals con Basecamp: el estudio crea su producto y el producto se vuelve el negocio.
 
-**Frase sobre Evolution GYM (28 oct): "el gimnasio de mi familia".**
+**Origen de Boaz (corrección del 23 dic):** Carlos conoció los procesos de un gimnasio trabajando en recepción. Esa experiencia orientó el diseño de Boaz, un producto propio de STRING para digitalizar la operación de gimnasios.
 
 ### Mensajes
 
@@ -98,7 +98,7 @@ Los negocios con local en México captan clientes por Instagram y WhatsApp y los
 
 **Las dos líneas en el sitio (en producción desde el lote 9a).** La página `/productos` muestra las dos:
 
-- **SaaS:** Boaz primero, en una sala clara propia, con su historia (nació de un sistema a la medida para Evolution GYM y se volvió producto), lo que hace hoy, sus planes Starter y Pro y su registro. Cierra con "Boaz es el primero", **sin nombres ni fechas** de lo que todavía no existe.
+- **SaaS:** Boaz primero, en una sala clara propia, con su historia (producto propio diseñado a partir de la experiencia de Carlos en recepción), lo que hace hoy, sus planes Starter y Pro y su registro. Cierra con "Boaz es el primero", **sin nombres ni fechas** de lo que todavía no existe.
 - **Sistemas a la medida:** una vitrina de cinco sistemas de ejemplo (restaurante, clínica, barbería, tienda en línea, empresa), uno por nivel, **marcados "Ejemplo"** y con "Datos de ejemplo" en cada pantalla, sin nombres de negocios. Cada sistema real entregado ocupa su lugar como caso.
 
 ### La agencia como laboratorio
@@ -112,7 +112,7 @@ Los negocios con local en México captan clientes por Instagram y WhatsApp y los
 
 | Etapa | A la medida | Productos | Termina cuando |
 |---|---|---|---|
-| **1 · Hoy** | Paga las cuentas | Boaz en piloto | Primer gimnasio que paga |
+| **1 · Hoy** | Paga las cuentas | Preparar el piloto de Boaz | Primer gimnasio que paga |
 | **2 · Tracción** | Selectiva | Boaz con 10 a 20 gimnasios | Boaz cubre los gastos fijos |
 | **3 · Producto** | Laboratorio | El negocio principal | — |
 
@@ -179,9 +179,8 @@ No prometer ventas garantizadas: **se garantizan tiempos y funcionamiento, nunca
 
 **Estado:**
 
-- **En producción desde el 13 de octubre** con Evolution GYM. Cobro seguro y aislamiento entre gimnasios probados.
-- **Se usa poco todavía** (en pruebas en recepción). En público: "En producción desde octubre de 2026", no "todos los días".
-- **Pausado:** WhatsApp automático, alertas, bot e inbox. **Escala no se vende como entregable** hasta activarlos; en el sitio va como "En desarrollo" (cambia a "En pruebas en un gimnasio real" cuando corra el piloto en Evolution).
+- **Origen:** producto propio de STRING. La experiencia de Carlos en recepción orientó su diseño. Las afirmaciones sobre implementaciones o uso por clientes requieren evidencia verificable.
+- **Pausado:** WhatsApp automático, alertas, bot e inbox. **Escala no se vende como entregable** hasta activarlos; en el sitio va como "En desarrollo" (cambia a "En pruebas en un gimnasio real" cuando se verifique un piloto real).
 - **No existe y no se vende:** sucursales, landing propia, biométrico, rutinas con IA, CFDI.
 - **Siguiente fase:** "listo para piloto" (respaldos, gimnasio de demostración, bienvenida y portal), luego **Finanzas: "el número del lunes"**.
 - **Registro en el sitio:** `/gym/registro` registra un gimnasio para una prueba de 14 días con Pro completo, sin tarjeta.
@@ -382,7 +381,7 @@ La plantilla de contrato la revisa un abogado una vez, antes del primer proyecto
 
 ### Copy
 
-Español mexicano. Habla un desarrollador que opera su propio negocio, no una agencia. **No se dice "hecho en casa" ni "probado en casa"** (30 oct): suena poco profesional. Se dice lo que pasó: probado en un negocio real, con clientes de verdad. Frases cortas, afirmaciones, números concretos o nada. "Panel", no "dashboard"; "prospecto", no "lead".
+Español mexicano. Habla un desarrollador que opera su propio negocio, no una agencia. **No se dice "hecho en casa" ni "probado en casa"** (30 oct): suena poco profesional. Se cuentan hechos verificables, como la experiencia de Carlos en recepción y lo que ofrece Boaz. Frases cortas, afirmaciones, números concretos o nada. "Panel", no "dashboard"; "prospecto", no "lead".
 
 ---
 
@@ -398,7 +397,7 @@ El sitio es un recorrido por siete salas, **cada una hecha con el lenguaje de un
 |---|---|---|---|
 | 1 · Inicio | **Literatura** | Qué hacemos y para quién | El cursor escribe el titular: "Software hecho con oficio. Y con arte." |
 | 2 · El problema | **Escultura** | "No es falta de demanda. Es falta de sistema." | Un bloque en línea que se talla al bajar: el sistema quita lo que sobra |
-| 3 · El caso real | **Cine** | Carlos, el fundador, cuenta la historia de Evolution GYM | Fotogramas dibujados (el mostrador de Evolution GYM) al hacer scroll y las cifras en mono, como créditos. **Sin foto** (2 nov) |
+| 3 · El origen de Boaz | **Cine** | Carlos cuenta cómo su trabajo en recepción orientó el diseño de Boaz | Fotogramas ilustrativos que se encienden al bajar y créditos en mono |
 | 4 · Los niveles | **Música** | Responde · Organiza · Automatiza · Controla · Empresa | Una cuerda por nivel, que suena si el visitante enciende el sonido, con una viñeta de sus artes acumuladas (Parte 5). Entrada: "Arte y calidad no están peleados." |
 | 5 · La galería | **Pintura** | La obra de cada sistema | Marcos sobre pared clara: STRING (sin luna), **Boaz** y "Tu negocio" |
 | 6 · Cómo trabajamos | **Arquitectura** | Proceso, el boceto y el estándar de servicio | El proceso como edificio en línea: cimientos, estructura, entrega |
@@ -480,14 +479,11 @@ Página interna solo para Carlos, para usar durante la llamada o la visita: dato
 
 | Dato | Cifra | Uso |
 |---|---|---|
-| Socios cargados en Evolution GYM | 129 | Sitio, propuestas, demo |
-| Socios activos en Evolution GYM | 70 | Sitio, propuestas, demo |
 | Productos en inventario | 23 | Demo |
-| Productos SaaS en producción | 1 | Sitio |
 | Niveles de sistema | 5 | Sitio |
 | Diagnóstico inicial | 24 horas | Sitio |
 
-> ⚠️ **Por refrescar antes de publicar:** las cifras de Evolution son del 18 de septiembre. Al 28 oct el Marcador da **53 activos**, y faltan 15 socios por registrar. **El sitio sale sin cifras de socios**; se agregan al recontar.
+> **Corrección del 23 dic:** las cifras de socios y las afirmaciones de uso en producción del relato anterior quedan retiradas del sitio, las propuestas y las demos.
 
 **Forma correcta:** "129 socios cargados, 70 activos". Siempre juntas.
 
@@ -560,7 +556,7 @@ Página interna solo para Carlos, para usar durante la llamada o la visita: dato
 | 1 | **/productos, camino A "Dos salas"**: Boaz en sala clara propia, vitrina a la medida en noche (lienzo STRING — Productos) | Distintos a la vista, de la misma familia |
 | 2 | **Titular de /productos: "Un sistema listo o uno a tu medida."** | Nombra las dos líneas en una frase |
 | 3 | **Escala no aparece en /productos** mientras WhatsApp y alertas estén en pausa | Su frase promete lo que está pausado |
-| 4 | **"En producción desde octubre de 2026"** en lugar de "todos los días en el mostrador" | Evolution aún lo usa poco; se dice lo verificable |
+| 4 | **Relato de uso de Boaz** | Sustituido por la corrección editorial del 23 dic |
 | 5 | **"Cuánto entra", no "cuánto gana"**, hasta que exista Finanzas | Sin gastos no hay ganancia que mostrar |
 | 6 | **El significado del nombre** ("en él hay fuerza") va en /productos | Es la historia de Boaz y la fe de su autor |
 | 7 | **Botón "Registra tu gimnasio"** a /gym/registro | Ese formulario registra un gimnasio para prueba, no solo contacto |
@@ -588,9 +584,9 @@ De Codeblock se tomaron **principios generales de negocio**, no su oferta: ning�
 | 7 | **Cursor: bloque verde de terminal con la I en negativo** (camino B) | Se lee como cursor real y aguanta a 16 px |
 | 8 | **Cada nivel suma un arte;** Empresa tiene las siete | Misma calidad y más alcance |
 | 9 | **Precios en el sitio: el "desde" de cada nivel**; Empresa se cotiza; el boceto sin precio | Da confianza y filtra |
-| 10 | **Mensajes de la casa** y **Evolution GYM: "el gimnasio de mi familia"** | La frase familiar es verdad y es más cálida |
+| 10 | **Mensajes de la casa** | El relato del origen de Boaz se corrigió el 23 dic |
 | 11 | **Carlos se presenta como fundador en la sala 3, con foto real** | La gente le compra a una persona |
-| 12 | **Galería: la lámina de Boaz** en su marco. **Sala 3 sin cifras de socios** al lanzamiento | Las cifras cambian mientras se registran 15 socios |
+| 12 | **Galería: la lámina de Boaz** en su marco. **Sala 3 sin cifras de socios** | El relato público se centra en el origen del producto |
 | 13 | **Continuidad: Cuida · Mejora · Impulsa** | "Escalamiento" chocaba con Escala de Boaz |
 | 14 | **Formulario de 4 campos + botón de WhatsApp aparte** | La pregunta "¿Qué te pasa hoy?" dice el nivel antes de la llamada |
 | 15 | **Aviso de privacidad y términos:** borradores con la LFPDPPP vigente (21 mar 2025); revisión de abogado cuando se pueda | Sin aviso no se puede lanzar |
@@ -599,10 +595,10 @@ De Codeblock se tomaron **principios generales de negocio**, no su oferta: ning�
 | 18 | **Dibujos con más realismo:** perspectiva, volumen y sombra rayada, a mano | Se reconocen como cosas reales |
 | 19 | **Sitio en producción** (29 oct) y **Plan de calidad aprobado** | El sitio correcto pasa a memorable |
 | 20 | **Se sale a vender con todas las mejoras**; **Boaz sale con su nombre**, IMPI cuando haya ingresos | Vender con seguridad en lo que muestra |
-| 21 | **Productos muestra las dos líneas**; el caso de Evolution GYM vive ahí | Las dos líneas son STRING |
+| 21 | **Productos muestra las dos líneas** | Las dos líneas son STRING |
 | 22 | **E-commerce entra a la oferta:** tienda propia en Controla, grande en Empresa | Mostrar la escalera completa |
 | 23 | **Fuera "hecho en casa" y "probado en casa"** de la voz | Poco profesional |
-| 24 | **Lotes 6, 7 y 8 en producción**. Sala 3: "Probado en un negocio real." | Plan de calidad, fases 1 a 3 |
+| 24 | **Lotes 6, 7 y 8 en producción** | Plan de calidad, fases 1 a 3 |
 | 25 | **Cada página de nivel es una sala con su dibujo** | Habla el arte que ese nivel suma |
 | 26 | **La luna sale del arte de la portada** (30 oct) | Decisión de Carlos |
 
@@ -645,7 +641,7 @@ STRING es la casa · dos líneas (productos y a la medida) · la agencia es labo
 
 - **Marca:** cerrada.
 - **Sitio:** en producción con la identidad nueva, lotes 0 a 20 (sin 15) y el arreglo de formularios: precios con IVA, SEO, sala 6 nueva y la herramienta de diagnóstico. Ver Parte 7.
-- **Boaz:** en producción con Evolution GYM. Cero clientes de pago. Sale con su nombre en el sitio.
+- **Boaz:** producto propio de STRING con su página y registro en el sitio.
 - **A la medida:** sin proyectos entregados todavía.
 - **Ventas:** **Boaz va primero** (5 fundadores antes del 20 dic); STRING se atiende si llega solo. Carlos estudia con las dos guías de ventas (6 nov) y usa el diagnóstico interno en el celular.
 - **Herramienta de diagnóstico:** probada por Carlos en producción (5 nov); por ahora sin ajustes.
@@ -752,7 +748,6 @@ STRING es la casa · dos líneas (productos y a la medida) · la agencia es labo
 - [ ] Régimen fiscal con un contador; persona física o empresa.
 - [ ] Revisión legal del aviso, los términos y el contrato a plazos.
 - [ ] Respaldos de Boaz antes del primer cliente de pago.
-- [ ] Cifras de Evolution cuando se recuenten los socios.
 
 **Documentos fuera del repo**
 
@@ -763,7 +758,7 @@ STRING es la casa · dos líneas (productos y a la medida) · la agencia es labo
 
 **Carlos Avilés.** CDMX. Desarrollador; Next.js, TypeScript, Supabase y arquitectura multitenant los aprendió construyendo Boaz. Opera STRING como persona física. Hoy sin ingreso fijo.
 
-**Evolution GYM**, el gimnasio de su familia, fue el primer cliente a medida y es el primer gimnasio en Boaz: caso, cazador de errores y demostración en vivo.
+**Experiencia en recepción.** Carlos trabajó en la recepción de un gimnasio. Ahí conoció los procesos de socios, entradas, cobros y caja que orientaron el diseño de Boaz.
 
 **Cómo trabaja:** razonamiento detrás de cada decisión, honestidad directa, paso por paso en procesos largos, prompts completos y listos para pegar cuando hay que instruir a otro agente.
 
@@ -776,14 +771,14 @@ STRING es la casa · dos líneas (productos y a la medida) · la agencia es labo
 ### Cómo se vende
 
 - **Canal principal: visita en persona** a gimnasios y negocios con local de la CDMX. La visita no vende: consigue la cita (demo de Boaz o llamada de diagnóstico). Horarios: gimnasios 10–13 h o 15–17 h (nunca en hora pico); barberías y estéticas a media mañana entre semana; restaurantes 16–18 h. Si no está el dueño, no se le vende a recepción.
-- Apertura: "Soy Carlos, desarrollador aquí de la ciudad. Hice el sistema con el que opera el gimnasio de mi familia… No vengo a venderte nada hoy."
+- Apertura: "Soy Carlos, desarrollador aquí de la ciudad. Trabajé en recepción de un gimnasio y diseñé Boaz para organizar la operación diaria de los gimnasios."
 - WhatsApp el mismo día después de cada visita y registro de cada visita (negocio, dueño, resultado, siguiente paso).
 - Referencia realista: 25–30 visitas por cliente al principio.
 - **Las redes no venden, confirman:** el dueño que conociste te busca esa noche y tiene que pensar "este cuate es serio". Por eso el SEO del lote 18 empieza por las búsquedas de marca.
 
 ### Carlos y STRING
 
-**Carlos es la cara; STRING es la casa.** En persona: "Soy Carlos, desarrollador. Tengo un taller de software que se llama STRING." Historia en tres líneas: "Soy Carlos, desarrollador en la CDMX. Construí el sistema con el que opera el gimnasio de mi familia, y se convirtió en Boaz. Hoy hago sistemas para negocios como el tuyo, con el mismo cuidado."
+**Carlos es la cara; STRING es la casa.** En persona: "Soy Carlos, desarrollador. Tengo un taller de software que se llama STRING." Historia en tres líneas: "Soy Carlos, desarrollador en la CDMX. Mi experiencia trabajando en la recepción de un gimnasio me ayudó a diseñar Boaz, nuestro sistema para gimnasios. También construyo sistemas a la medida para negocios."
 
 ### WhatsApp Business (4 nov)
 

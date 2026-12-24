@@ -39,6 +39,12 @@ vender el 8 nov.
 
 Producción sirve `main` con el lote 25 (merge d75796b, PR #23): deploy de Vercel en Production, 25 nov. Nada se fusiona a `main` sin el visto bueno de Carlos.
 
+## Corrección editorial del origen de Boaz
+
+En revisión local en `correccion-origen-boaz`. La portada, /nosotros, /productos y /boaz presentan Boaz como producto propio de STRING, diseñado a partir de lo que Carlos aprendió trabajando en recepción. Se retiraron las afirmaciones de uso real y sus cifras, también en la documentación vigente y los metadatos de /boaz.
+
+**Fuera del alcance de este lote:** la descripción heredada de /gym contiene «probado en un gimnasio real» en `app/gym/layout.jsx` y `app/gym/registro/page.jsx`. Queda pendiente corregir ese metadato cuando se revise el registro.
+
 ## Arreglos del KB Parte 7
 
 | Arreglo | Dónde está hoy | Lote |
@@ -79,7 +85,7 @@ Producción sirve `main` con el lote 25 (merge d75796b, PR #23): deploy de Verce
 - **Domicilio** del responsable para el aviso de privacidad (lo pide la ley) y fecha de publicación. Listo para
   un solo cambio: `DOMICILIO` en `app/(sitio)/aviso-de-privacidad/page.jsx` y la frase en `docs/textos.md`
   (§ Aviso de privacidad, "Quién es responsable de tus datos").
-- Del KB, abiertos: si el sonido se queda, recontar cifras de Evolution GYM.
+- Del KB, abierto: si el sonido se queda.
 - Facebook (profile.php?id=61576042750915) y TikTok (@stringmx) salieron del sameAs en el lote 18. Vuelven al JSON-LD
   solo si Carlos los mantiene activos con su foto y el nombre de STRING.
 - **Dominio sin www** (reconocimiento del lote 18): `https://stringwebs.com` redirige a www con **307** (temporal) y
@@ -294,7 +300,7 @@ Producción sirve `main` con el lote 25 (merge d75796b, PR #23): deploy de Verce
 - Página de nivel: un solo componente con los datos de `app/lib/niveles.js`; "Qué incluye" con las frases de la tabla de textos.md;
   "Cuando crezcas" solo con la tarjeta (Controla: "Empresa + Música, escultura y cine"; Empresa: "Ver los cinco niveles");
   ejemplos y alt de Carlos; cuerdas en `hairline`. Título y descripción derivados.
-- Sala 3: titular "Probado en un negocio real." (textos.md, 30 oct).
+- Sala 3: el titular de ese lote quedó sustituido. El vigente está en `textos.md`, § Sala 3 · El origen de Boaz.
 - La portada sin la luna verde: fuera del dibujo de la ciudad, con su CSS y sus tokens; alt sin "con una luna verde" (Carlos, 30 oct).
 
 ## Decisiones tomadas en el lote 7
