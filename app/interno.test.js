@@ -90,7 +90,9 @@ describe("cada ruta de /interno pasa por exigirCarlos()", () => {
   it("las únicas server actions sin exigirCarlos() son entrar, verificar y salir", () => {
     const acciones = archivos(dir).filter((f) => /^\s*["']use server["']/.test(fs.readFileSync(f, "utf8")));
     const exportadas = acciones.flatMap((f) =>
-      [...fs.readFileSync(f, "utf8").matchAll(/export async function (\w+)/g)].map((m) => m[1])
+      [...fs.readFileSync(f, "utf8").matchAll(/^export async function (\w+)\([^)]*\) \{\s*([^\n]*)/gm)]
+        .filter(([, , primeraLinea]) => primeraLinea !== "await exigirCarlos();")
+        .map(([, nombre]) => nombre)
     );
     expect(exportadas.sort()).toEqual(["entrar", "salir", "verificar"]);
   });
