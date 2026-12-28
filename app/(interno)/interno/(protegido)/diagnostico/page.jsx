@@ -1,9 +1,8 @@
 import { exigirCarlos } from "@/app/lib/interno/exigirCarlos";
-import { CONTENIDO_DIAGNOSTICO } from "@/app/lib/interno/diagnostico/contenido";
+import { CONTENIDO_DIAGNOSTICO, NICHOS } from "@/app/lib/interno/llamada/condiciones-vigentes";
 import { OFERTAS } from "@/app/lib/interno/diagnostico/ofertas";
 import { GUION } from "@/app/lib/interno/llamada/guion";
 import { BOCETO, EMPRESA_MINIMO } from "@/app/lib/interno/precios-interno";
-import { NICHOS } from "@/app/lib/interno/llamada/nichos";
 import { Llamada } from "./llamada/Llamada";
 
 // La herramienta de las llamadas con prospectos (lote 20; nichos nuevos desde

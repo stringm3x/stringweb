@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { GARANTIA_ENTREGA } from "@/app/lib/condiciones-comerciales";
 import localFont from "next/font/local";
 import { Cierre } from "@/app/components/salas/Cierre";
 import { CUERPO, ENLACE, ETIQUETA, SALA, TITULAR } from "@/app/components/salas/estilos";
@@ -58,7 +59,7 @@ const METODO = [
   {
     numero: "05",
     paso: "Entrego revisado.",
-    texto: "Cada sistema lo reviso yo antes de entregarlo. Después, la continuidad lo cuida.",
+    texto: "Reviso cada sistema antes de entregarlo. Después puedes contratar continuidad.",
   },
 ];
 
@@ -222,10 +223,7 @@ export default function NosotrosPage() {
                 </li>
               ))}
             </ol>
-            <p className={CUERPO}>
-              <span className="text-texto">Lo que garantizo:</span> tiempos y funcionamiento, por escrito.{" "}
-              <span className="text-texto">Lo que no garantizo:</span> ventas. Nadie puede.
-            </p>
+            <p className={CUERPO}>{GARANTIA_ENTREGA}</p>
             <p className="text-cuerpo">
               <a href="/#como-trabajamos" className={`font-semibold ${ENLACE}`}>
                 Nuestro estándar de servicio <span aria-hidden="true">→</span>

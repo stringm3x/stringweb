@@ -41,7 +41,7 @@ export function PasoNivel({ nivel, sugerido, gimnasio, boceto, fundador, siguien
           )}
           {oferta.continuidad && (
             <p className="font-mono text-cifra text-texto-suave">
-              Continuidad: {oferta.continuidad.nombre}, desde {oferta.continuidad.desde} al mes
+              Continuidad opcional: {oferta.continuidad.nombre}, desde {oferta.continuidad.desde} MXN al mes con IVA incluido
             </p>
           )}
           {crece && <p className="font-mono text-cifra text-texto-suave">{llenar(T.cuandoCrezca, { nivel: NOMBRES[crece] })}</p>}

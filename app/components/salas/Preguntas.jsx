@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { CUERPO, ENLACE, SALA, TITULAR } from "./estilos";
+import { ALCANCE_CONTINUIDAD, CAMBIOS_ALCANCE, GARANTIA_ENTREGA, OTRAS_FORMAS_PAGO } from "@/app/lib/condiciones-comerciales";
 import { CONTINUIDAD_DESDE, DESDE, IVA } from "@/app/lib/precios";
 
 // Preguntas frecuentes (docs/textos.md). <details> abre y cierra sin JS y
@@ -26,29 +27,34 @@ const PREGUNTAS = [
     p: "¿Cómo se paga?",
     r: (
       <>
-        Con anticipo. Responde y Organiza, <Cifra>50 %</Cifra> al empezar y <Cifra>50 %</Cifra>{" "}
-        al entregar. Automatiza y Controla, en tres pagos: <Cifra>40, 30 y 30 %</Cifra>. También puedes pagar a
-        meses con tarjeta de crédito o, en Responde y Organiza, con un plan mensual.
+        En Responde y Organiza pagas <Cifra>50 %</Cifra> al empezar y <Cifra>50 %</Cifra>{" "}
+        al entregar. En Automatiza y Controla, pagas en tres partes de <Cifra>40 %, 30 % y 30 %</Cifra>.
+        {" "}En Empresa, pagas por hitos según tu propuesta. {OTRAS_FORMAS_PAGO}
       </>
     ),
   },
   {
     p: "¿Me hacen descuento?",
-    r: "No descontamos. Si el precio pesa, ajustamos el alcance o lo pagas a meses.",
+    r: "No descontamos. Si necesitas ajustar la inversión, revisamos el alcance.",
   },
   {
     p: "¿Me garantizan que voy a vender más?",
-    r: "No. Garantizamos tiempos y que tu sistema funcione. Las ventas son de tu negocio; el sistema hace que no se te escapen.",
+    r: "No. El compromiso de STRING es entregar el sistema con el alcance que acordamos por escrito.",
   },
   {
     p: "¿Qué es el boceto?",
     r: "El primer paso de Automatiza en adelante: el mapa de tus procesos, la primera pantalla y tu obra en boceto. Si contratas el sistema, se acredita completo.",
   },
   {
+    p: "¿Qué garantía incluye el sistema?",
+    r: `${GARANTIA_ENTREGA} ${CAMBIOS_ALCANCE}`,
+  },
+  {
     p: "¿Qué pasa después de la entrega?",
     r: (
       <>
-        Sigue la continuidad: cuidamos tu sistema cada mes, desde <Cifra>{CONTINUIDAD_DESDE}</Cifra> ({IVA}).
+        Puedes contratar continuidad desde <Cifra>{CONTINUIDAD_DESDE} MXN</Cifra> al mes ({IVA}).
+        {" "}{ALCANCE_CONTINUIDAD}
       </>
     ),
   },

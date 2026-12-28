@@ -1,6 +1,7 @@
 import { Boton } from "../ui/Boton";
 import { ETIQUETA } from "../salas/estilos";
 import { ArtesQueSuma } from "./ArtesQueSuma";
+import { OTRAS_FORMAS_PAGO } from "@/app/lib/condiciones-comerciales";
 import { continuidadNivel } from "@/app/lib/precios";
 import { IvaIncluido } from "../ui/IvaIncluido";
 
@@ -54,12 +55,16 @@ export function FichaObra({ nivel }) {
             "Pago",
             <>
               {nivel.pago}
-              {nivel.pagoTambien && (
-                <span className="block font-sans text-texto-suave">{nivel.pagoTambien}</span>
-              )}
+              <span className="block font-sans text-texto-suave">{OTRAS_FORMAS_PAGO}</span>
             </>,
           ],
-          ["Después", despues ? <>Desde {despues} al mes <IvaIncluido /></> : "Según su propuesta"],
+          [
+            "Después",
+            <>
+              {despues ? <>Desde {despues} MXN al mes <IvaIncluido /></> : "Según su propuesta"}
+              <span className="block font-sans text-texto-suave">Continuidad opcional</span>
+            </>,
+          ],
         ].map(([que, cual]) => (
           <div key={que} className="flex items-baseline justify-between gap-space-3 border-t border-hairline py-space-2">
             <dt className="text-texto-suave">{que}</dt>

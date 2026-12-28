@@ -1,3 +1,4 @@
+import { CAMBIOS_ALCANCE, HORARIO_SOPORTE, PLAZO_RESOLUCION } from "@/app/lib/condiciones-comerciales";
 import { Escenario } from "./Escenario";
 import { CUERPO, ETIQUETA, SALA, TITULAR } from "./estilos";
 
@@ -40,12 +41,12 @@ const PASOS = [
   },
   {
     nombre: "Propuesta.",
-    texto: "Por escrito: qué incluye, qué no incluye, precio y continuidad. Vale 7 días.",
+    texto: "Por escrito: alcance, precio y opción de continuidad. Vale 7 días.",
   },
   {
     nombre: "Construcción.",
     texto:
-      "El alcance se firma antes de empezar. Lo nuevo se cotiza aparte o va en la siguiente versión. Te mandamos el avance por escrito cada viernes.",
+      `El alcance se firma antes de empezar. ${CAMBIOS_ALCANCE} Te mandamos el avance por escrito cada viernes.`,
   },
   {
     nombre: "Entrega.",
@@ -54,8 +55,8 @@ const PASOS = [
 ];
 
 const ESTANDAR = [
-  { que: "Respuesta a tus mensajes", cuando: "1 día hábil" },
-  { que: "Si tu sistema no cobra o no deja entrar", cuando: "4 horas hábiles" },
+  { que: "Fallas críticas", cuando: "Atención inicial prioritaria dentro de un día hábil" },
+  { que: "Dudas e incidencias normales", cuando: "Respuesta dentro de un día hábil" },
   { que: "Resumen de cada llamada", cuando: "El mismo día, por escrito" },
   { que: "Avance del proyecto", cuando: "Cada viernes, por escrito" },
   { que: "Propuesta después del diagnóstico", cuando: "2 días hábiles" },
@@ -131,11 +132,9 @@ export function Sala6Trabajo() {
               </div>
             ))}
           </dl>
-          <p className="text-pequeno text-texto-suave">Días hábiles: lunes a viernes, de 9 a 19 h.</p>
-          <p className="text-cuerpo text-texto">
-            Garantizamos tiempos y que tu sistema funcione. Nunca prometemos ventas. Un responsable
-            con nombre: Carlos Avilés.
-          </p>
+          <p className={CUERPO}>{PLAZO_RESOLUCION}</p>
+          <p className="text-pequeno text-texto-suave">{HORARIO_SOPORTE}</p>
+          <p className="text-cuerpo text-texto">Tu responsable en STRING es Carlos Avilés.</p>
         </div>
       </div>
     </section>

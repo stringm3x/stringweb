@@ -19,8 +19,7 @@ export const SE_COTIZA = "Se cotiza";
 // "Desde $9,500" o "Se cotiza", como en la sala 4 y la página de nivel.
 export const precioNivel = (slug) => (DESDE[slug] ? `Desde ${DESDE[slug]}` : SE_COTIZA);
 
-// Continuidad: el "desde" al mes. Los planes no muestran precio en el sitio;
-// sus valores viven aquí por si se nombran.
+// Continuidad opcional: precios públicos desde, en MXN al mes con IVA incluido.
 export const CONTINUIDAD_DESDE = "$2,100";
 export const CONTINUIDAD = {
   cuida: "$2,100",

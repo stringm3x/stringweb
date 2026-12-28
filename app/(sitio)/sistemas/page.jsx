@@ -1,5 +1,7 @@
+import Link from "next/link";
+import { ALCANCE_CONTINUIDAD, GARANTIA_ENTREGA } from "@/app/lib/condiciones-comerciales";
 import { Cierre } from "@/app/components/salas/Cierre";
-import { CUERPO, ETIQUETA } from "@/app/components/salas/estilos";
+import { CUERPO, ENLACE, ETIQUETA } from "@/app/components/salas/estilos";
 import { Boton } from "@/app/components/ui/Boton";
 import { DibujoTarjeta, Tarjeta, dosCifras } from "@/app/components/ui/Tarjeta";
 import { NIVELES } from "@/app/lib/niveles";
@@ -25,8 +27,8 @@ export const metadata = metadatosPagina({
 const INCLUYEN = [
   "El mismo sistema de diseño y el mismo cuidado en cada pantalla.",
   "Su propia obra, que nace contigo.",
-  "Nuestro estándar de servicio: respuesta en un día hábil y avance por escrito cada viernes.",
-  `Continuidad para que tu sistema siga funcionando, desde ${CONTINUIDAD_DESDE} al mes.`,
+  "Resumen por escrito de cada llamada el mismo día y avance por escrito cada viernes.",
+  GARANTIA_ENTREGA,
 ];
 
 export default function SistemasPage() {
@@ -96,6 +98,14 @@ export default function SistemasPage() {
                 </li>
               ))}
             </ul>
+            <Link href="/#como-trabajamos" className={`self-start text-cuerpo ${ENLACE}`}>
+              Nuestro estándar de servicio
+            </Link>
+            <p className={CUERPO}>
+              La continuidad es opcional. Desde{" "}
+              <span className="font-mono text-texto">{CONTINUIDAD_DESDE} MXN</span> al mes <IvaIncluido />.
+              {" "}{ALCANCE_CONTINUIDAD}
+            </p>
           </section>
         </div>
       </div>
