@@ -41,7 +41,7 @@ test("en escritorio la ficha acompaña pegada bajo la barra", async ({ page }) =
   expect(Math.round(ficha.y)).toBe(104);
 });
 
-test("/sistemas lleva a cada nivel y sus textos están en textos.md", async ({ page }) => {
+test("/sistemas lleva a cada nivel y muestra los textos vigentes", async ({ page }) => {
   await page.goto("/sistemas");
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Cinco niveles. La misma calidad.");
   for (const [slug] of NIVELES) {
@@ -49,7 +49,12 @@ test("/sistemas lleva a cada nivel y sus textos están en textos.md", async ({ p
   }
   const puntos = await page.locator("#incluyen ~ ul li").allInnerTexts();
   expect(puntos).toHaveLength(4);
-  for (const p of puntos) expect(TEXTOS).toContain(p.replace(/^✓\s*/, "").trim());
+  const condiciones = fs.readFileSync(path.resolve("docs/condiciones-comerciales.md"), "utf8");
+  for (const [i, punto] of puntos.entries()) {
+    const copy = punto.replace(/^✓\s*/, "").trim();
+    const fuente = i < 2 ? TEXTOS : condiciones;
+    expect(fuente.includes(copy), copy).toBe(true);
+  }
 });
 
 test("la sala 4 enlaza a cada página de nivel", async ({ page }) => {

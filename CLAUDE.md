@@ -10,6 +10,7 @@ Aquí solo se habla de él como producto en venta.
 | Documento | Manda en |
 |---|---|
 | `docs/kb/KB-Maestro-STRING.md` | Negocio, niveles, precios, cifras autorizadas (Parte 8), el sitio (Parte 7) |
+| `docs/condiciones-comerciales.md` | Condiciones públicas de sistemas a la medida vigentes desde el 28 dic 2026 |
 | `docs/diseno.md` (STRING — Identidad) | Todo lo visual: logo, color, tipografía, arte, salas |
 | `docs/sistema/` (Identidad 2026) | Tokens (`tokens.json`), componentes con HTML de referencia (Logo, Botón, Ciudad, Cuerda, Galería, Portada) |
 | `docs/textos.md` (Textos del sitio) | El copy final de cada sala, formulario, pie y legales |
@@ -19,7 +20,8 @@ Aquí solo se habla de él como producto en venta.
 
 Si el código contradice un documento, manda el documento y se reporta. Si dos documentos chocan:
 textos → `textos.md`; componentes, estados y movimiento → `calidad.md`; visual → `diseno.md`;
-negocio y cifras → KB. Si no se resuelve, se pregunta.
+negocio y cifras → KB. Para soporte, garantía, continuidad y pagos de proyectos nuevos rigen
+las condiciones públicas vigentes. Si no se resuelve, se pregunta.
 Estado del trabajo y deuda técnica: `docs/estado.md`. Reportes por lote: `reportes/`.
 
 ## Qué es STRING
@@ -30,7 +32,7 @@ tiene su marca y STRING lo firma.
 
 - **Sistemas a la medida:** cinco niveles, una sola familia, misma calidad; cambia el alcance.
   En el sitio solo se muestra el "desde": Responde $9,500 · Organiza $21,000 · Automatiza $32,500 ·
-  Controla $46,500 · Empresa se cotiza. Continuidad: Cuida · Mejora · Impulsa, desde $2,100 al mes.
+  Controla $46,500 · Empresa se cotiza. Continuidad opcional: Cuida desde $2,100 · Mejora desde $3,500 · Impulsa desde $5,800 MXN al mes.
   Todos con IVA incluido (4 nov); en pantalla, la etiqueta "IVA incluido" junto a cada precio.
 - **Productos:** Boaz, producto propio de STRING para digitalizar la operación de gimnasios. Barberías, clínicas y
   restaurantes no existen todavía: nunca se presentan como disponibles.

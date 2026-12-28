@@ -1,7 +1,9 @@
+import Link from "next/link";
+import { CAMBIOS_ALCANCE, GARANTIA_ENTREGA } from "@/app/lib/condiciones-comerciales";
 import { NIVELES, nivelPorSlug } from "@/app/lib/niveles";
 import { SE_COTIZA } from "@/app/lib/precios";
 import { Cierre } from "../salas/Cierre";
-import { CUERPO, ETIQUETA } from "../salas/estilos";
+import { CUERPO, ENLACE, ETIQUETA } from "../salas/estilos";
 import { DibujoTarjeta, Tarjeta, dosCifras } from "../ui/Tarjeta";
 import { IvaIncluido } from "../ui/IvaIncluido";
 import { Ejemplo } from "./Ejemplo";
@@ -144,7 +146,11 @@ export function PaginaNivel({ slug }) {
                   </li>
                 ))}
               </ol>
-              <p className={CUERPO}>Te mandamos el avance cada viernes.</p>
+              <p className={CUERPO}>Te mandamos el avance por escrito cada viernes.</p>
+              <p className={CUERPO}>{GARANTIA_ENTREGA} {CAMBIOS_ALCANCE}</p>
+              <Link href="/#como-trabajamos" className={`self-start text-cuerpo ${ENLACE}`}>
+                Nuestro estándar de servicio
+              </Link>
             </Seccion>
 
             <Seccion id="crezcas" titulo="Cuando crezcas">

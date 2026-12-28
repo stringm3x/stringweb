@@ -1,9 +1,8 @@
 import { notFound } from "next/navigation";
-import { CONTENIDO_DIAGNOSTICO } from "@/app/lib/interno/diagnostico/contenido";
+import { CONTENIDO_DIAGNOSTICO, NICHOS } from "@/app/lib/interno/llamada/condiciones-vigentes";
 import { OFERTAS } from "@/app/lib/interno/diagnostico/ofertas";
 import { GUION } from "@/app/lib/interno/llamada/guion";
 import { BOCETO, EMPRESA_MINIMO } from "@/app/lib/interno/precios-interno";
-import { NICHOS } from "@/app/lib/interno/llamada/nichos";
 import { Banco } from "./Banco";
 
 // Banco de pruebas de /interno/diagnostico (lote 20), solo en desarrollo:
