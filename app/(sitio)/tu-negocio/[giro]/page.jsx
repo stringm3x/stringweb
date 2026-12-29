@@ -7,11 +7,12 @@ import { metadatosPagina } from "@/app/lib/compartir";
 import { migas } from "@/app/lib/jsonld";
 
 // Los giros de esta ruta se generan al construir con la plantilla de su grupo.
-// /tu-negocio/empresas y /tu-negocio/escuelas tienen su propia página.
+// Escuelas, distribuidoras y empresas tienen páginas propias.
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return GIROS.filter((g) => g.slug !== "escuelas").map((g) => ({ giro: g.slug }));
+  return GIROS.filter((g) => !["escuelas", "distribuidoras"].includes(g.slug))
+    .map((g) => ({ giro: g.slug }));
 }
 
 // Título y descripción de Google (lote 18): viven en giros.js.

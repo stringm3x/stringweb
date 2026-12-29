@@ -32,7 +32,7 @@ test("Gimnasios lleva a Boaz y las empresas, a su página", async ({ page }) => 
 });
 
 test("un giro grande regresa a empresas y el 04 lleva la cuerda verde", async ({ page }) => {
-  await page.goto("/tu-negocio/distribuidoras");
+  await page.goto("/tu-negocio/inmobiliarias");
   await expect(page.getByRole("link", { name: "Tu negocio · Empresas" })).toHaveAttribute("href", "/tu-negocio/empresas");
   await expect(page.locator(".giro-cuerda path.stroke-acento")).toHaveCount(1);
 });
