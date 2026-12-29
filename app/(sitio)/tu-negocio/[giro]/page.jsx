@@ -7,11 +7,11 @@ import { metadatosPagina } from "@/app/lib/compartir";
 import { migas } from "@/app/lib/jsonld";
 
 // Los giros de esta ruta se generan al construir con la plantilla de su grupo.
-// Escuelas, distribuidoras y empresas tienen páginas propias.
+// Escuelas, distribuidoras, inmobiliarias y empresas tienen páginas propias.
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return GIROS.filter((g) => !["escuelas", "distribuidoras"].includes(g.slug))
+  return GIROS.filter((g) => !["escuelas", "distribuidoras", "inmobiliarias"].includes(g.slug))
     .map((g) => ({ giro: g.slug }));
 }
 

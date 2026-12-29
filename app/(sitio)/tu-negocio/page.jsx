@@ -13,6 +13,13 @@ import { metadatosPagina } from "@/app/lib/compartir";
 const DESCRIPCION =
   "Sistemas para barberías, clínicas, restaurantes, tiendas en línea y empresas. Elige tu giro y ve tu escalera de niveles.";
 
+// TODO(textos): validar la etiqueta comercial de las tres tarjetas con recorrido.
+const GRANDES_VITRINA = GRANDES.map((giro) =>
+  ["distribuidoras", "escuelas", "inmobiliarias"].includes(giro.slug)
+    ? { ...giro, cta: "Soluciones según tu operación" }
+    : giro,
+);
+
 export const metadata = metadatosPagina({
   titulo: "Tu negocio · STRING",
   descripcion: DESCRIPCION,
@@ -56,7 +63,7 @@ export default function TuNegocioPage() {
                 Ver cómo trabajamos con empresas&nbsp;<span aria-hidden="true">→</span>
               </Link>
             </div>
-            <Tarjetas giros={GRANDES} cuerda={3} />
+            <Tarjetas giros={GRANDES_VITRINA} cuerda={3} />
           </Entra>
         </div>
       </div>
