@@ -1,7 +1,8 @@
+import { IvaIncluido } from "../ui/IvaIncluido";
 import { DibujoTarjeta, Tarjeta, dosCifras } from "../ui/Tarjeta";
 
 // La tarjeta de un giro (lote 11): nombre, su frase y, en mono, desde cuánto
-// ("DESDE $9,500 →"), "SE COTIZA →" o "CONOCE BOAZ →". Los giros grandes van
+// o su enlace al recorrido o a Boaz. Los giros grandes van
 // con la cuerda de 3 px. Arriba, su dibujo y su número (lote 12).
 export function TarjetaGiro({ giro, cuerda, numero }) {
   return (
@@ -13,9 +14,9 @@ export function TarjetaGiro({ giro, cuerda, numero }) {
       className="h-full w-full"
     >
       <h3 className="text-subtitulo">{giro.nombre}</h3>
-      <p className="text-cuerpo text-texto-suave">{giro.frase}</p>
+      <p className="text-cuerpo text-texto-suave">{giro.recorrido?.tarjeta ?? giro.frase}</p>
       <p className="mt-auto font-mono text-cifra uppercase text-texto">
-        {giro.cta} <span aria-hidden="true">→</span>
+        {giro.cta}{giro.muestraPrecio && <> <IvaIncluido /></>} <span aria-hidden="true">→</span>
       </p>
     </Tarjeta>
   );

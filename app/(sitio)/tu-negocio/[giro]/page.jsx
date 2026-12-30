@@ -6,13 +6,13 @@ import { JsonLd } from "@/app/components/JsonLd";
 import { metadatosPagina } from "@/app/lib/compartir";
 import { migas } from "@/app/lib/jsonld";
 
-// /tu-negocio/<giro> (lote 11): los nueve giros se generan al construir, cada
-// uno con la plantilla de su grupo; cualquier otro es 404. /tu-negocio/empresas
-// es su propia página.
+// Los giros de esta ruta se generan al construir con la plantilla de su grupo.
+// Escuelas, distribuidoras, inmobiliarias y empresas tienen páginas propias.
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return GIROS.map((g) => ({ giro: g.slug }));
+  return GIROS.filter((g) => !["escuelas", "distribuidoras", "inmobiliarias"].includes(g.slug))
+    .map((g) => ({ giro: g.slug }));
 }
 
 // Título y descripción de Google (lote 18): viven en giros.js.

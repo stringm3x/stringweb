@@ -77,9 +77,14 @@ export const GIMNASIOS = {
   cta: "CONOCE BOAZ",
 };
 
+// TODO(textos): validar el copy de los recorridos para ambas vitrinas.
 const GIROS_GRANDES = [
   {
     slug: "distribuidoras",
+    recorrido: {
+      titular: "Cotizaciones con responsable y seguimiento.",
+      tarjeta: "Cotizaciones por revisar, pedidos y saldos por cobrar.",
+    },
     nombre: "Distribuidoras y mayoristas",
     frase: "Pedidos, inventario, rutas y cobranza en un sistema.",
     titular: "Del pedido a la cobranza, sin perder nada.",
@@ -93,6 +98,9 @@ const GIROS_GRANDES = [
   },
   {
     slug: "inmobiliarias",
+    recorrido: {
+      tarjeta: "Solicitudes, asesores y visitas por desarrollo.",
+    },
     nombre: "Inmobiliarias",
     frase: "Cada prospecto, cada propiedad, cada cita.",
     titular: "Cada prospecto, cada propiedad, cada cita.",
@@ -106,6 +114,10 @@ const GIROS_GRANDES = [
   },
   {
     slug: "escuelas",
+    recorrido: {
+      titular: "Cada solicitud de informes, con un responsable.",
+      tarjeta: "Solicitudes de informes, inscripciones y grupos.",
+    },
     nombre: "Escuelas y academias",
     frase: "Inscripciones, pagos y avisos sin papeles.",
     titular: "Inscripciones, pagos y avisos sin papeles.",
@@ -174,7 +186,8 @@ const completar = (grupo, desde) => (giro) => ({
   etiqueta: `TU NEGOCIO · ${giro.nombre.toUpperCase()}`,
   href: `/tu-negocio/${giro.slug}`,
   dibujo: `/arte/giros/${giro.slug}.svg`,
-  cta: precioDe(giro.desde ?? desde).toUpperCase(),
+  cta: giro.recorrido ? "Soluciones según tu operación" : precioDe(giro.desde ?? desde).toUpperCase(),
+  muestraPrecio: !giro.recorrido && (giro.desde ?? desde) !== "empresa",
 });
 
 export const LOCAL = GIROS_LOCAL.map(completar("local", "responde"));

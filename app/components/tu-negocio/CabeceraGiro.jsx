@@ -21,7 +21,7 @@ export function CabeceraGiro({ giro, volver, volverHref, coletilla, children }) 
         </Link>
         <p className={ETIQUETA}>{giro.etiqueta}</p>
         <h1 className="text-balance text-[44px] font-semibold leading-[1.02] tracking-[-0.035em] md:text-[60px] lg:text-[72px]">
-          {giro.titular}
+          {giro.recorrido?.titular ?? giro.titular}
         </h1>
         <p className="text-cuerpo-l text-texto">
           “{giro.cita}”{coletilla && <span className="text-texto-suave"> {coletilla}</span>}
