@@ -15,7 +15,7 @@ const GIRO = giroPorSlug("distribuidoras");
 // TODO(textos): copy del prototipo para revisión editorial de Carlos.
 export const metadata = metadatosPagina({
   titulo: GIRO.tituloSeo,
-  descripcion: "Organiza cotizaciones, clientes, pedidos, inventario y cobranza en un sistema a la medida para distribuidoras y mayoristas.",
+  descripcion: "Sistemas a la medida para distribuidoras y mayoristas que necesitan revisar cotizaciones y consultar pedidos, existencias y saldos por cobrar.",
   ruta: GIRO.href,
   imagenPropia: true,
 });
@@ -44,7 +44,7 @@ const FILAS = [
   {
     nivel: "empresa",
     pasa: "Varias sucursales o almacenes necesitan coordinar pedidos con accesos distintos.",
-    hace: "Un sistema para coordinar sedes y permisos. El alcance se define en el mapa de procesos y se cotiza por proyecto.",
+    hace: "Un sistema para consultar pedidos y existencias por almacén, con permisos por equipo. Se cotiza después del mapa de procesos.",
   },
 ];
 
@@ -55,8 +55,7 @@ export default function DistribuidorasPage() {
       <div className="mx-auto flex max-w-contenido flex-col gap-space-7">
         <CabeceraGiro giro={GIRO} volver="Tu negocio · Empresas" volverHref="/tu-negocio/empresas">
           <p className={CUERPO}>
-            Ventas puede ver qué cotizaciones esperan revisión y a quién le toca dar seguimiento.
-            Cuando el alcance lo pide, el mismo sistema reúne pedidos, inventario y cobranza.
+            Ventas puede ver qué cotizaciones esperan revisión, qué pidió el cliente y quién se hará cargo del seguimiento.
           </p>
           <Boton href="#recorrido" variante="texto" className="self-start">
             Ver el recorrido de una cotización
@@ -65,41 +64,20 @@ export default function DistribuidorasPage() {
 
         <section id="recorrido" tabIndex={-1} aria-labelledby="recorrido-titulo" className="flex scroll-mt-24 flex-col gap-space-4 border-t border-hairline pt-space-6">
           <h2 id="recorrido-titulo" className="text-balance text-subtitulo md:text-[40px]">
-            De la solicitud al seguimiento.
+            De la solicitud a la revisión de partidas.
           </h2>
           <p className={`max-w-[43rem] ${CUERPO}`}>
-            Prepara un pedido, revisa sus partidas y decide cuándo la cotización está lista para que ventas le dé seguimiento.
+            Prepara un borrador, compara las cantidades con existencias ficticias y aprueba la cotización de ejemplo.
           </p>
           <RecorridoCotizacion />
-          {/* Un corte de video autorizado podría ir aquí, con imagen previa y carga bajo demanda. */}
-          <div className="flex flex-wrap items-center gap-x-space-4 gap-y-space-1">
-            <p className="max-w-[43rem] text-pequeno text-texto-suave">
-              En la simulación no se envían mensajes ni se reserva inventario.
-            </p>
-            <Boton href="/diagnostico" variante="texto">Solicitar diagnóstico gratuito</Boton>
-          </div>
+          <Boton href="/diagnostico" variante="texto" className="self-start">Solicitar diagnóstico gratuito</Boton>
         </section>
 
         <section aria-labelledby="operacion-titulo" className="flex flex-col gap-space-5 border-t border-hairline pt-space-6">
           <h2 id="operacion-titulo" className="text-balance text-subtitulo md:text-[40px]">
-            Empieza por lo que hoy se te pierde.
+            Desde recibir consultas hasta coordinar almacenes.
           </h2>
-          <div className="grid gap-space-4 md:grid-cols-2 md:gap-space-6">
-            <div className="flex flex-col gap-space-2 border-t border-hairline pt-space-3">
-              <h3 className="text-cuerpo font-semibold">Cotizaciones y clientes</h3>
-              <p className={CUERPO}>
-                Puedes empezar con un registro de clientes, lo que pidió cada uno y quién sigue la cotización.
-                Ventas puede retomar una conversación sin revisar todos los chats.
-              </p>
-            </div>
-            <div className="flex flex-col gap-space-2 border-t border-hairline pt-space-3">
-              <h3 className="text-cuerpo font-semibold">Pedidos, inventario y cobranza</h3>
-              <p className={CUERPO}>
-                Agrega en otra etapa el control de lo que se surte, las existencias por almacén y los saldos pendientes.
-                Si ya usas otras herramientas, revisamos qué conviene conectar antes de cotizar.
-              </p>
-            </div>
-          </div>
+          <p className={`max-w-[43rem] ${CUERPO}`}>La demo muestra la revisión de una cotización. Responde cubre la página de productos y la primera respuesta.</p>
           <Escalera filas={FILAS} />
         </section>
 
@@ -113,10 +91,9 @@ export default function DistribuidorasPage() {
             y cómo le das seguimiento. El alcance y el precio quedan por escrito en la propuesta.
           </p>
           <div className="flex flex-wrap items-center gap-x-space-4 gap-y-space-2">
-            <Boton href="/diagnostico" variante="primario">Solicitar diagnóstico</Boton>
+            <Boton href="/diagnostico" variante="primario">Solicitar diagnóstico gratuito</Boton>
             <Boton href={whatsappUrl()} variante="texto" flecha={false}>Escríbenos por WhatsApp</Boton>
           </div>
-          <p className="text-pequeno text-texto-suave">Te respondemos en un día hábil.</p>
         </section>
       </div>
     </div>

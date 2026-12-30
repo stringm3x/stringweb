@@ -6,5 +6,5 @@ export const size = TAMANO;
 export const contentType = "image/png";
 
 export default function Image() {
-  return imagenCompartir(giroPorSlug("escuelas").titular);
+  return imagenCompartir(giroPorSlug("escuelas").recorrido.titular);
 }

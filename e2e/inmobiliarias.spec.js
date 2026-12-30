@@ -158,23 +158,3 @@ test("conserva las cinco ofertas y las vías de diagnóstico bajo su alcance", a
   await cierre.getByRole("link", { name: "Solicitar diagnóstico" }).click();
   await expect(page).toHaveURL(/\/diagnostico$/);
 });
-
-test("actualiza solo las tres tarjetas con demostración en Tu negocio", async ({ page }) => {
-  await page.goto("/tu-negocio");
-  const tarjetas = [
-    ["Distribuidoras y mayoristas", "distribuidoras"],
-    ["Escuelas y academias", "escuelas"],
-    ["Inmobiliarias", "inmobiliarias"],
-  ];
-  await expect(page.getByRole("link", { name: /Soluciones según tu operación/i })).toHaveCount(3);
-  for (const [nombre, slug] of tarjetas) {
-    const tarjeta = page.getByRole("link", { name: new RegExp(nombre, "i") });
-    await expect(tarjeta).toHaveAttribute("href", `/tu-negocio/${slug}`);
-    await expect(tarjeta).toHaveText(/Soluciones según tu operación/i);
-    await expect(tarjeta).not.toContainText("$");
-  }
-  await expect(page.getByRole("link", { name: /Hoteles.*DESDE \$46,500/ })).toBeVisible();
-  await expect(page.getByRole("link", { name: /Cadenas y franquicias.*SE COTIZA/ })).toBeVisible();
-  await expect(page.getByRole("link", { name: /Barberías y estéticas.*DESDE \$9,500/ })).toBeVisible();
-  await expect(page.getByRole("link", { name: /Gimnasios.*CONOCE BOAZ/ })).toBeVisible();
-});

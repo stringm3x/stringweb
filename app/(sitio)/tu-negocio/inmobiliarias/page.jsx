@@ -1,11 +1,9 @@
 import { RecorridoVisita } from "@/app/components/inmobiliarias/RecorridoVisita";
 import { JsonLd } from "@/app/components/JsonLd";
-import { CUERPO, ETIQUETA, TITULAR } from "@/app/components/salas/estilos";
+import { CUERPO, TITULAR } from "@/app/components/salas/estilos";
 import { CabeceraGiro } from "@/app/components/tu-negocio/CabeceraGiro";
-import { CuerdaFija } from "@/app/components/tu-negocio/CuerdaFija";
 import { Escalera } from "@/app/components/tu-negocio/Escalera";
 import { Boton } from "@/app/components/ui/Boton";
-import { Entra } from "@/app/components/ui/Entra";
 import { metadatosPagina } from "@/app/lib/compartir";
 import { whatsappUrl } from "@/app/lib/contacto";
 import { giroPorSlug } from "@/app/lib/giros";
@@ -16,7 +14,7 @@ const GIRO = giroPorSlug("inmobiliarias");
 // TODO(textos): copy del prototipo para revisión editorial de Carlos.
 export const metadata = metadatosPagina({
   titulo: GIRO.tituloSeo,
-  descripcion: GIRO.descripcionSeo,
+  descripcion: "Sistemas a la medida para inmobiliarias que necesitan organizar solicitudes, asesores y visitas por desarrollo.",
   ruta: GIRO.href,
   imagenPropia: true,
 });
@@ -45,7 +43,7 @@ const FILAS = [
   {
     nivel: "empresa",
     pasa: "Varias oficinas o equipos comparten desarrollos y necesitan permisos distintos.",
-    hace: "Un sistema para coordinar equipos y accesos. El alcance se define en el mapa de procesos y se cotiza por proyecto.",
+    hace: "Un sistema para compartir desarrollos entre oficinas, con permisos para cada equipo. Se cotiza después del mapa de procesos.",
   },
 ];
 
@@ -56,8 +54,7 @@ export default function InmobiliariasPage() {
       <div className="mx-auto flex max-w-contenido flex-col gap-space-7">
         <CabeceraGiro giro={GIRO} volver="Tu negocio · Empresas" volverHref="/tu-negocio/empresas">
           <p className={CUERPO}>
-            Cuando tienes varios desarrollos, tu equipo puede ver qué inmueble le interesa a cada prospecto,
-            quién lo atiende y qué falta por hacer.
+            Reúne las solicitudes de tus desarrollos. Tu equipo puede ver qué inmueble le interesa a cada prospecto, quién lo atiende y si ya hay visita.
           </p>
           <Boton href="#recorrido" variante="texto" className="self-start">Ver el recorrido de una visita</Boton>
         </CabeceraGiro>
@@ -67,37 +64,17 @@ export default function InmobiliariasPage() {
             De la solicitud al seguimiento.
           </h2>
           <p className={`max-w-[43rem] ${CUERPO}`}>
-            Registra una solicitud por un inmueble, asígnala a un asesor y programa una visita de ejemplo.
-            La ficha reúne lo que el equipo necesita para dar seguimiento.
+            Registra una solicitud por un inmueble, asígnala a un asesor y programa una visita de ejemplo. Después registra la atención del pendiente.
           </p>
           <RecorridoVisita />
           <Boton href="/diagnostico" variante="texto" className="self-start">Solicitar diagnóstico gratuito</Boton>
         </section>
 
-        <Entra as="section" aria-labelledby="haria" className="flex flex-col gap-space-4 border-t border-hairline pt-space-6">
-          <h2 id="haria" className={ETIQUETA}>Lo que haría tu sistema</h2>
-          <ol className="flex flex-col">
-            {GIRO.puntos.map((punto, i) => (
-              <li key={punto} className="flex flex-col gap-space-3 pt-space-4">
-                <CuerdaFija calibre={i === 3 ? 2.4 : 1.2} verde={i === 3} orden={i} />
-                <p className="grid grid-cols-[40px_1fr] gap-space-3 text-cuerpo-l text-texto">
-                  <span className="font-mono text-cifra text-texto-suave">0{i + 1}</span>
-                  {punto}
-                </p>
-              </li>
-            ))}
-          </ol>
-          <p className={CUERPO}>Son ejemplos. Tu sistema se define en el mapa de procesos.</p>
-        </Entra>
-
         <section aria-labelledby="operacion-titulo" className="flex flex-col gap-space-5 border-t border-hairline pt-space-6">
           <h2 id="operacion-titulo" className="text-balance text-subtitulo md:text-[40px]">
-            Empieza por lo que tu equipo necesita hoy.
+            Desde recibir solicitudes hasta coordinar oficinas.
           </h2>
-          <p className={`max-w-[43rem] ${CUERPO}`}>
-            El recorrido combina registro, asignación, agenda y seguimiento. Puedes empezar por recibir solicitudes
-            y sumar funciones conforme lo necesite tu operación.
-          </p>
+          <p className={`max-w-[43rem] ${CUERPO}`}>La demo incluye la asignación y la visita. Responde cubre la página del desarrollo y la primera respuesta.</p>
           <Escalera filas={FILAS} />
         </section>
 
@@ -110,10 +87,9 @@ export default function InmobiliariasPage() {
             y cómo les dan seguimiento. El alcance y el precio quedan por escrito en la propuesta.
           </p>
           <div className="flex flex-wrap items-center gap-x-space-4 gap-y-space-2">
-            <Boton href="/diagnostico" variante="primario">Solicitar diagnóstico</Boton>
+            <Boton href="/diagnostico" variante="primario">Solicitar diagnóstico gratuito</Boton>
             <Boton href={whatsappUrl()} variante="texto" flecha={false}>Escríbenos por WhatsApp</Boton>
           </div>
-          <p className="text-pequeno text-texto-suave">Te respondemos en un día hábil.</p>
         </section>
       </div>
     </div>

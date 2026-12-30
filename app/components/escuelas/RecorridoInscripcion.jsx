@@ -28,9 +28,9 @@ const PASOS = [
   },
   {
     titulo: "Inscripción",
-    estado: "Inscripción confirmada",
+    estado: "Inscripción simulada confirmada",
     responsable: "Coordinación",
-    detalle: "La persona acepta el horario. Coordinación confirma la inscripción en el grupo.",
+    detalle: "La persona acepta el horario y coordinación deja registrada la inscripción en la demo.",
     accion: "Reiniciar recorrido",
   },
 ];
@@ -46,6 +46,9 @@ export function RecorridoInscripcion() {
       <div className="flex flex-wrap items-center justify-between gap-x-space-3 gap-y-space-1 border-b border-hairline px-space-3 py-space-3 font-mono text-xs text-texto-suave sm:px-space-4">
         <p>Demostración simulada · Datos ficticios</p>
         <p>Solicitud ESC-01</p>
+        <p className="w-full font-sans text-pequeno">
+          La inscripción solo se simula. No se envían avisos ni se registran pagos reales.
+        </p>
       </div>
       <div className="grid lg:grid-cols-[minmax(0,1fr)_minmax(0,2fr)]">
         <ol role="list" aria-label="Pasos de la solicitud" className="grid grid-cols-2 gap-space-2 p-space-3 sm:p-space-4 lg:grid-cols-1 lg:content-start">

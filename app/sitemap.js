@@ -13,25 +13,20 @@ const LOTE_13 = "2026-11-04"; // legales y /diagnostico: su descripción propia
 const LOTE_18 = "2026-11-04"; // títulos, descripciones y JSON-LD
 const LOTE_21 = "2026-11-06"; // /boaz: Escala próximamente y Programa Fundadores
 const CONDICIONES = "2026-12-28"; // soporte, garantía, pagos y continuidad de sistemas a la medida
-const PROTOTIPO_INMOBILIARIAS = "2026-12-29"; // recorrido y tarjetas de /tu-negocio
-const PROTOTIPOS_GIRO = "2026-12-28"; // recorridos de escuelas y distribuidoras
+const REVISION_COMERCIAL = "2026-12-29"; // vitrinas y páginas con recorrido
 const LOTE_24 = "2026-11-12"; // Términos y Aviso de Boaz; /terminos enlaza a los de Boaz
 
 const ROUTES = [
   { path: "/", priority: 1.0, changeFrequency: "weekly", lastmod: CONDICIONES },
   { path: "/sistemas", priority: 0.9, changeFrequency: "monthly", lastmod: CONDICIONES },
   ...NIVELES.map((n) => ({ path: `/sistemas/${n.slug}`, priority: 0.8, changeFrequency: "monthly", lastmod: CONDICIONES })),
-  { path: "/tu-negocio", priority: 0.9, changeFrequency: "monthly", lastmod: PROTOTIPO_INMOBILIARIAS },
-  { path: "/tu-negocio/empresas", priority: 0.8, changeFrequency: "monthly", lastmod: LOTE_18 },
+  { path: "/tu-negocio", priority: 0.9, changeFrequency: "monthly", lastmod: REVISION_COMERCIAL },
+  { path: "/tu-negocio/empresas", priority: 0.8, changeFrequency: "monthly", lastmod: REVISION_COMERCIAL },
   ...GIROS.map((g) => ({
     path: `/tu-negocio/${g.slug}`,
     priority: 0.8,
     changeFrequency: "monthly",
-    lastmod: {
-      distribuidoras: PROTOTIPOS_GIRO,
-      escuelas: PROTOTIPOS_GIRO,
-      inmobiliarias: PROTOTIPO_INMOBILIARIAS,
-    }[g.slug] ?? LOTE_18,
+    lastmod: g.recorrido ? REVISION_COMERCIAL : LOTE_18,
   })),
   { path: "/nosotros", priority: 0.7, changeFrequency: "monthly", lastmod: CONDICIONES },
   { path: "/diagnostico", priority: 0.8, changeFrequency: "monthly", lastmod: LOTE_13 },

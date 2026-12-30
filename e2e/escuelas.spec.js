@@ -6,7 +6,7 @@ const FLUJO = [
   ["Por registrar", "Por asignar", "Registrar solicitud"],
   ["Registrada", "Recepción", "Asignar y dar seguimiento"],
   ["En seguimiento", "Coordinación", "Confirmar inscripción"],
-  ["Inscripción confirmada", "Coordinación", "Reiniciar recorrido"],
+  ["Inscripción simulada confirmada", "Coordinación", "Reiniciar recorrido"],
 ];
 
 for (const width of [375, 1440]) {
@@ -15,13 +15,13 @@ for (const width of [375, 1440]) {
 
     test("recorre y reinicia la inscripción con teclado, sin desbordamientos", async ({ page }) => {
       await page.emulateMedia({ reducedMotion: "reduce" });
-      const medios = [];
+      const solicitudes = [];
       page.on("request", (request) => {
-        if (request.resourceType() === "media") medios.push(request.url());
+        if (request.resourceType() === "media" || !["GET", "HEAD", "OPTIONS"].includes(request.method())) solicitudes.push(request.url());
       });
       const respuesta = await page.goto(RUTA);
       expect(respuesta.status()).toBe(200);
-      await expect(page.getByRole("heading", { level: 1 })).toHaveText("Inscripciones, pagos y avisos sin papeles.");
+      await expect(page.getByRole("heading", { level: 1 })).toHaveText("Cada solicitud de informes, con un responsable.");
       await expect(page.locator('header img[src="/arte/giros/escuelas.svg"]')).toBeVisible();
 
       const enlace = page.getByRole("link", { name: "Ver el recorrido de una solicitud" });
@@ -31,6 +31,7 @@ for (const width of [375, 1440]) {
 
       const recorrido = page.getByRole("region", { name: "De pedir informes a inscribirse." });
       await expect(recorrido.getByText("Demostración simulada · Datos ficticios")).toBeVisible();
+      await expect(recorrido.getByText(/no se envían avisos.*pagos reales/i)).toBeVisible();
       await expect(recorrido.locator("[aria-current=step]")).toHaveText(/Pide informes/);
       const estado = recorrido.getByRole("status");
       for (const [etapa, responsable, accion] of FLUJO) {
@@ -51,7 +52,7 @@ for (const width of [375, 1440]) {
 
       expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(width);
       expect(await recorrido.evaluate((el) => el.scrollWidth)).toBeLessThanOrEqual(width);
-      expect(medios).toEqual([]);
+      expect(solicitudes).toEqual([]);
       await expect(page.locator("video, iframe")).toHaveCount(0);
       const { violations } = await new AxeBuilder({ page })
         .withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"]).analyze();

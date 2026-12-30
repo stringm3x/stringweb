@@ -11,21 +11,21 @@ for (const width of [375, 1440]) {
       await page.emulateMedia({ reducedMotion: "reduce" });
       const solicitudes = [];
       page.on("request", (request) => {
-        if (request.resourceType() === "media" || request.method() === "POST") solicitudes.push(request.url());
+        if (request.resourceType() === "media" || !["GET", "HEAD", "OPTIONS"].includes(request.method())) solicitudes.push(request.url());
       });
 
       const respuesta = await page.goto(RUTA);
       expect(respuesta.status()).toBe(200);
-      await expect(page.getByRole("heading", { level: 1 })).toHaveText("Del pedido a la cobranza, sin perder nada.");
+      await expect(page.getByRole("heading", { level: 1 })).toHaveText("Cotizaciones con responsable y seguimiento.");
       await expect(page.locator('header img[src="/arte/giros/distribuidoras.svg"]')).toBeVisible();
       await expect(page.getByRole("link", { name: "Tu negocio · Empresas" })).toHaveAttribute("href", "/tu-negocio/empresas");
 
       await page.getByRole("link", { name: "Ver el recorrido de una cotización" }).press("Enter");
       await expect(page).toHaveURL(/#recorrido$/);
-      const recorrido = page.getByRole("region", { name: "De la solicitud al seguimiento." });
+      const recorrido = page.getByRole("region", { name: "De la solicitud a la revisión de partidas." });
       const estado = recorrido.getByRole("status");
       const paso = recorrido.locator("[aria-current=step]");
-      const preparar = recorrido.getByRole("button", { name: "Preparar pedido" });
+      const preparar = recorrido.getByRole("button", { name: "Preparar borrador" });
       const turnar = recorrido.getByRole("button", { name: "Pasar a revisión" });
       const aprobar = recorrido.getByRole("button", { name: "Aprobar cotización" });
       const reiniciar = recorrido.getByRole("button", { name: "Reiniciar recorrido" });
@@ -34,6 +34,7 @@ for (const width of [375, 1440]) {
       const tabla = recorrido.getByRole("table", { name: "Partidas de la cotización" });
 
       await expect(recorrido.getByText("Demostración simulada · Datos ficticios")).toBeVisible();
+      await expect(recorrido.getByText(/no envía la cotización ni reserva existencias/i)).toBeVisible();
       await expect(estado).toContainText("Solicitud recibida");
       await expect(paso).toContainText("Solicitud");
       await expect(tabla.getByRole("columnheader", { name: "Disponible" })).toHaveCount(0);
@@ -41,7 +42,7 @@ for (const width of [375, 1440]) {
       await preparar.focus();
       expect(await preparar.evaluate((el) => getComputedStyle(el).outlineStyle)).not.toBe("none");
       await page.keyboard.press("Space");
-      await expect(estado).toContainText("Pedido en borrador");
+      await expect(estado).toContainText("Cotización en borrador");
       await expect(paso).toContainText("Preparación");
       await expect(turnar).toBeFocused();
       await page.keyboard.press("Enter");
@@ -86,8 +87,8 @@ for (const width of [375, 1440]) {
       await page.keyboard.press("Tab");
       await expect(aprobar).toBeFocused();
       await page.keyboard.press("Enter");
-      await expect(estado).toContainText("Cotización aprobada");
-      await expect(estado).toContainText("Ventas tiene pendiente compartir la cotización y dar seguimiento");
+      await expect(estado).toContainText("Cotización de ejemplo aprobada");
+      await expect(estado).toContainText("La aprobación quedó registrada en la demo");
       await expect(paso).toContainText("Seguimiento");
       await expect(tabla.getByRole("row")).toHaveCount(3);
       await expect(aprobar).toHaveCount(0);

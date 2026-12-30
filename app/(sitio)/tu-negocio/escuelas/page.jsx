@@ -15,7 +15,7 @@ const GIRO = giroPorSlug("escuelas");
 // TODO(textos): copy del prototipo para revisión editorial de Carlos.
 export const metadata = metadatosPagina({
   titulo: GIRO.tituloSeo,
-  descripcion: "Administra informes, inscripciones, grupos, pagos y seguimiento en un sistema a la medida para escuelas y academias.",
+  descripcion: "Sistemas a la medida para academias y escuelas que necesitan registrar solicitudes, organizar grupos y consultar inscripciones y colegiaturas.",
   ruta: GIRO.href,
   imagenPropia: true,
 });
@@ -44,7 +44,7 @@ const FILAS = [
   {
     nivel: "empresa",
     pasa: "Varias sedes necesitan compartir información y cada equipo tiene tareas y permisos distintos.",
-    hace: "Un sistema para coordinar sedes y accesos. El alcance se define en el mapa de procesos y se cotiza por proyecto.",
+    hace: "Un sistema para consultar grupos por sede y definir lo que puede gestionar cada equipo. Se cotiza después del mapa de procesos.",
   },
 ];
 
@@ -55,8 +55,7 @@ export default function EscuelasPage() {
       <div className="mx-auto flex max-w-contenido flex-col gap-space-7">
         <CabeceraGiro giro={GIRO} volver="Tu negocio · Empresas" volverHref="/tu-negocio/empresas">
           <p className={CUERPO}>
-            Lleva los informes, las inscripciones, los grupos y los pagos registrados en un solo lugar.
-            Recepción puede ver a quién le falta seguimiento.
+            Recepción puede ver quién pidió informes, qué curso le interesa y si ya pasó a coordinación o quedó inscrito.
           </p>
           <Boton href="#recorrido" variante="texto" className="self-start">
             Ver el recorrido de una solicitud
@@ -68,38 +67,17 @@ export default function EscuelasPage() {
             De pedir informes a inscribirse.
           </h2>
           <p className={`max-w-[43rem] ${CUERPO}`}>
-            Sigue una solicitud de principio a fin y mira qué ve recepción en cada paso.
+            Registra una solicitud de ejemplo, asígnala a coordinación y revisa cómo se confirma la inscripción.
           </p>
           <RecorridoInscripcion />
-          {/* El video aprobado iría aquí, con imagen previa y carga bajo demanda. */}
-          <div className="flex flex-wrap items-center gap-x-space-4 gap-y-space-1">
-            <p id="video-academias" className="max-w-[43rem] text-pequeno text-texto-suave">
-              Los pasos y quién se encarga de cada uno se definen con tu equipo.
-            </p>
-            <Boton href="/diagnostico" variante="texto">Solicitar diagnóstico gratuito</Boton>
-          </div>
+          <Boton href="/diagnostico" variante="texto" className="self-start">Solicitar diagnóstico gratuito</Boton>
         </section>
 
         <section aria-labelledby="operacion-titulo" className="flex flex-col gap-space-5 border-t border-hairline pt-space-6">
           <h2 id="operacion-titulo" className="text-balance text-subtitulo md:text-[40px]">
-            Lo que necesita tu academia hoy.
+            Desde recibir informes hasta coordinar sedes.
           </h2>
-          <div className="grid gap-space-4 md:grid-cols-2 md:gap-space-6">
-            <div className="flex flex-col gap-space-2 border-t border-hairline pt-space-3">
-              <h3 className="text-cuerpo font-semibold">Una academia pequeña</h3>
-              <p className={CUERPO}>
-                Empieza con tus cursos y horarios en una página. Si ya recibes informes por varios medios,
-                reúne las solicitudes y deja claro quién debe darles seguimiento.
-              </p>
-            </div>
-            <div className="flex flex-col gap-space-2 border-t border-hairline pt-space-3">
-              <h3 className="text-cuerpo font-semibold">Varios profesores, grupos o sedes</h3>
-              <p className={CUERPO}>
-                Revisa horarios y grupos por profesor, quién se inscribió y qué colegiaturas están registradas.
-                Si hay varias sedes, define qué puede consultar y cambiar cada equipo.
-              </p>
-            </div>
-          </div>
+          <p className={`max-w-[43rem] ${CUERPO}`}>La demo llega hasta la inscripción. Responde cubre la página de cursos y la primera respuesta.</p>
           <Escalera filas={FILAS} />
         </section>
 
@@ -113,10 +91,9 @@ export default function EscuelasPage() {
             seguimiento y cómo registras inscripciones y pagos. El alcance y el precio quedan por escrito en la propuesta.
           </p>
           <div className="flex flex-wrap items-center gap-x-space-4 gap-y-space-2">
-            <Boton href="/diagnostico" variante="primario">Solicitar diagnóstico</Boton>
+            <Boton href="/diagnostico" variante="primario">Solicitar diagnóstico gratuito</Boton>
             <Boton href={whatsappUrl()} variante="texto" flecha={false}>Escríbenos por WhatsApp</Boton>
           </div>
-          <p className="text-pequeno text-texto-suave">Te respondemos en un día hábil.</p>
         </section>
       </div>
     </div>

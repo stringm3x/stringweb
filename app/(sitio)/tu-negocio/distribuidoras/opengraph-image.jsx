@@ -6,5 +6,5 @@ export const size = TAMANO;
 export const contentType = "image/png";
 
 export default function Image() {
-  return imagenCompartir(giroPorSlug("distribuidoras").titular);
+  return imagenCompartir(giroPorSlug("distribuidoras").recorrido.titular);
 }

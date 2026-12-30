@@ -51,6 +51,9 @@ export function RecorridoCotizacion() {
       <div className="flex flex-wrap items-center justify-between gap-x-space-3 gap-y-space-1 border-b border-hairline px-space-3 py-space-3 font-mono text-xs text-texto-suave sm:px-space-4">
         <p>Demostración simulada · Datos ficticios</p>
         <p>Cotización COT-01</p>
+        <p className="w-full font-sans text-pequeno">
+          El inventario es ficticio. La aprobación no envía la cotización ni reserva existencias.
+        </p>
       </div>
       <div className="grid lg:grid-cols-[minmax(0,1fr)_minmax(0,2fr)]">
         <ol role="list" aria-label="Pasos de la cotización" className="grid grid-cols-2 gap-space-2 p-space-3 sm:p-space-4 lg:grid-cols-1 lg:content-start">
